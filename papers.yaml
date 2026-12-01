@@ -1842,6 +1842,16 @@ papers:
     category: weight-generation
     citations: 73
     note: A hypernetwork writes a document's content into LoRA weights in one pass, internalizing context without fine-tuning.
+  - title: 'Program-as-Weights: A Programming Paradigm for Fuzzy Functions'
+    authors: Wentao Zhang et al.
+    year: 2026
+    date: '2026-07-02'
+    venue: NeurIPS 2026
+    url: https://arxiv.org/abs/2607.02512
+    code: https://github.com/programasweights/programasweights-python
+    category: weight-generation
+    citations: 3
+    note: Trains a neural compiler to generate LoRA adapters that edit a frozen interpreter’s weights from a natural-language function description.
   - title: Scaling Laws for Hypernetwork-Based Knowledge Injection in Large Language Models
     authors: Nischay Dhankhar et al.
     year: 2026

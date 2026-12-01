@@ -28,12 +28,12 @@ Publication dates are those of the first public version, usually arXiv v1. Citat
   - [Self-Editing Models](#self-editing-models) (7)
   - [Replications, Critiques and Alternatives](#replications-critiques-and-alternatives) (16)
   - [Security](#security) (3)
-- [Foundations and Related Areas](#foundations-and-related-areas) (194)
+- [Foundations and Related Areas](#foundations-and-related-areas) (195)
   - [Model and Knowledge Editing](#model-and-knowledge-editing) (38)
   - [Analyses of Weight Edits](#analyses-of-weight-edits) (22)
   - [Task Vectors, Task Arithmetic and Model Merging](#task-vectors-task-arithmetic-and-model-merging) (39)
   - [Weight-Space Learning](#weight-space-learning) (39)
-  - [Weight Generation](#weight-generation) (30)
+  - [Weight Generation](#weight-generation) (31)
   - [Weight-Based Interpretability](#weight-based-interpretability) (26)
 - [Resources](#resources) (33)
   - [Benchmarks, Datasets, Tools and Model Zoos](#benchmarks-datasets-tools-and-model-zoos) (25)
@@ -354,6 +354,7 @@ Hypernetworks and generative models (diffusion, flow matching, autoregressive) t
 - [HyperThink: Text-to-Parameter Hypernetworks for Efficient Reasoning](https://arxiv.org/abs/2610.03039) - *Donggyun Kim et al., COLM 2026. Published 2026-10-02, 1 citation.* Generates question-conditioned parameter updates that amortize long chain-of-thought reasoning into weights.
 - [Permutation-Equivariant Flow Matching for Alignment-Free Neural Weight Generation](https://arxiv.org/abs/2609.32833) - *Arkadi Piven et al., arXiv preprint. Published 2026-09-26, 0 citations.* Flow matching with a permutation-equivariant velocity field that learns to generate weights from unaligned, independently trained networks.
 - [Scaling Laws for Hypernetwork-Based Knowledge Injection in Large Language Models](https://arxiv.org/abs/2607.19604) - *Nischay Dhankhar et al., arXiv preprint. Published 2026-07-21, 2 citations.* Scaling laws for hypernetworks that write knowledge into LoRA weights.
+- [Program-as-Weights: A Programming Paradigm for Fuzzy Functions](https://arxiv.org/abs/2607.02512) - *Wentao Zhang et al., NeurIPS 2026. Published 2026-07-02, 3 citations.* Trains a neural compiler to generate LoRA adapters that edit a frozen interpreter’s weights from a natural-language function description. [[Code](https://github.com/programasweights/programasweights-python)]
 - [Doc-to-LoRA: Learning to Instantly Internalize Contexts](https://arxiv.org/abs/2602.15902) - *Rujikorn Charakorn et al., arXiv preprint. Published 2026-02-13, 73 citations.* A hypernetwork writes a document's content into LoRA weights in one pass, internalizing context without fine-tuning.
 - [SHINE: A Scalable In-Context Hypernetwork for Mapping Context to LoRA in a Single Pass](https://arxiv.org/abs/2602.06358) - *Yewei Liu et al., arXiv preprint. Published 2026-02-06, 40 citations.* Reuses a frozen LLM as an in-context hypernetwork that maps a context directly to LoRA weights.
 - [DeepWeightFlow: Re-Basined Flow Matching for Generating Neural Network Weights](https://arxiv.org/abs/2601.05052) - *Saumya Gupta et al., ICLR 2026. Published 2026-01-08, 10 citations.* Flow matching over full network weights, with re-basin alignment, that generates ResNets and ViTs.
@@ -475,4 +476,4 @@ Contributions are welcome! The list is generated from [`papers.yaml`](papers.yam
 
 To the extent possible under law, the contributors have waived all copyright and related or neighboring rights to this work. See [LICENSE](LICENSE).
 
-<sub>307 papers. This file is generated from `papers.yaml` by `scripts/build_readme.py`; do not edit it by hand.</sub>
+<sub>308 papers. This file is generated from `papers.yaml` by `scripts/build_readme.py`; do not edit it by hand.</sub>
