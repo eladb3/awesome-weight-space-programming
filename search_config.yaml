@@ -17,6 +17,8 @@ queries:
     - "rank-one model editing"
     - "editing factual associations"
     - "MEMIT"
+    - "knowledge erasure"
+    - '"unlearning" AND "closed-form"'
   task-arithmetic-merging:
     - "task vector"
     - "task arithmetic"
