@@ -69,6 +69,8 @@ queries:
     - "write the weights"
     - "weight edits"
     - '"weight" AND "readers"'
+    - "weight editing"
+    - '"LLM-guided" AND "weights"'
 
 # Example arXiv API call (spaces as %20, quotes as %22, AND as +AND+):
 # https://export.arxiv.org/api/query?search_query=abs:%22model%20editing%22&sortBy=submittedDate&sortOrder=descending&max_results=100
