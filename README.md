@@ -20,16 +20,16 @@ Publication dates are those of the first public version, usually arXiv v1. Citat
 
 ## Contents
 
-- [Weight-Space Programming](#weight-space-programming) (92)
+- [Weight-Space Programming](#weight-space-programming) (93)
   - [Reading Weights](#reading-weights) (8)
   - [Editing and Repairing Models](#editing-and-repairing-models) (33)
   - [Adding Capabilities to Trained Models](#adding-capabilities-to-trained-models) (3)
   - [Writing Weights from Scratch](#writing-weights-from-scratch) (17)
   - [Self-Editing Models](#self-editing-models) (7)
-  - [Replications, Critiques and Alternatives](#replications-critiques-and-alternatives) (19)
+  - [Replications, Critiques and Alternatives](#replications-critiques-and-alternatives) (20)
   - [Security](#security) (5)
-- [Foundations and Related Areas](#foundations-and-related-areas) (201)
-  - [Model and Knowledge Editing](#model-and-knowledge-editing) (41)
+- [Foundations and Related Areas](#foundations-and-related-areas) (202)
+  - [Model and Knowledge Editing](#model-and-knowledge-editing) (42)
   - [Analyses of Weight Edits](#analyses-of-weight-edits) (23)
   - [Task Vectors, Task Arithmetic and Model Merging](#task-vectors-task-arithmetic-and-model-merging) (41)
   - [Weight-Space Learning](#weight-space-learning) (39)
@@ -166,6 +166,7 @@ Independent replications, tests of what the reading and writing really rely on, 
 - [Replicating and Extending Weight-Space Programming: Frontier LLMs Compile Programs into Weights and Read Input Layers](https://arxiv.org/abs/2611.21449) - *Roksana Goworek et al., arXiv preprint. Published 2026-11-16, 3 citations.* Independent replication of LLM weight-space programming; finds that written networks behave like compiled programs and that weight reading relies mostly on the input layer.
 - [Just sort it! A note on the LP behind rank-one anti-loop edits](https://arxiv.org/abs/2611.21432) - *Matteo Fischetti, arXiv preprint. Published 2026-11-16, 1 citation.* Shows that the sparse linear program behind the agent's rank-one anti-loop edit can be replaced by a simple sort, simplifying a celebrated WSP fix.
 - [Same Fix, Different Weights: Replicating Weight-Space Programming with Claude](https://arxiv.org/abs/2611.20953) - *Subham Kundu, arXiv preprint. Published 2026-11-16, 3 citations.* Pre-registered replication of weight reading, repair, and writing with a different frontier model, with untrained-network and permutation controls.
+- [Weight-Space Audit of MIT-p50c and DNA Weight Editing (SGNE-CC) on Qwen3.5-0.8B at a 32,768-Token Generation Limit (EN / RU)](https://doi.org/10.5281/zenodo.24235218) - *Igor M. Zhuk, Technical report (Zenodo). Published 2026-11-15.* Shows that full-budget greedy decoding without sampling penalties exposes hidden collapse in the MIT-p50c Qwen3.5-0.8B patch, and replaces it with a norm-preserving column rotation that holds accuracy. [[Code](https://github.com/Nondual-Observer/dna-weight-editing)]
 - [Can Large Language Models Optimize Pretrained Neural Network Weights? A Multi-Phase Empirical Evaluation of Gradient-Free Editing in YOLO26 Object Detection](https://arxiv.org/abs/2611.17789) - *Mohamed Abdallah Salem, arXiv preprint. Published 2026-11-13, 1 citation.* A negative result: on YOLO detectors, LLM-proposed weight edits show no significant advantage over a matched random-policy control or classical gradient-free optimizers.
 - [Tree-Ising: Repairing Language Models with Bit-Level Ising Edits](https://arxiv.org/abs/2611.14210) - *Hadi Salloum and Ammar Ali, arXiv preprint. Published 2026-11-10, 2 citations.* Replaces an LLM agent's weight repair with a sparse discrete optimization over the model's own bits, a solver-based contrast to agent-driven editing.
 - [Can an LLM Actually Reason and Program about Neural Network's Weights or is it just memorization on steroids? Exploring "Weight-Space Programming"](https://arxiv.org/abs/2611.08070) - *Nazmus Sakib Ahmed, arXiv preprint. Published 2026-11-05, 17 citations.* Probes whether an LLM reading raw CNN weights is reasoning about the weights or relying on local arithmetic plus memorized dataset priors.
@@ -197,6 +198,7 @@ Methods that change specific facts or behaviours by computing or learning a targ
 - [TS-Edit: A Model Editing Framework for Adversarial Defense in Time-Series Foundation Models](https://arxiv.org/abs/2612.04835) - *Vaibhav Achar et al., NeurIPS 2026 Workshop. Published 2026-12-03, 0 citations.* Carries causal tracing and ROME/MEMIT rank-one edits over to a time-series foundation model, using them to localize and undo the effect of adversarial input corruption in the feed-forward weights.
 - [StratEdit: Curing Overthinking via 0.3% Weight Edits Without RL](https://arxiv.org/abs/2612.04220) - *Qihong Lin et al., arXiv preprint. Published 2026-12-02, 0 citations.* Shows that a reasoning model's stopping behaviour, not just a stored fact, can be changed by one calibrated static update along Fisher directions tied to response length, touching under 0.3% of the weights and transferring beyond the math prompts it was computed from.
 - [WADE: Wasserstein Distributional Alignment for Knowledge Erasure in LLMs](https://arxiv.org/abs/2612.00534) - *Hanyu Pei et al., arXiv preprint. Published 2026-11-30, 0 citations.* Turns unlearning into a non-iterative closed-form rewrite of selected MLP down-projections that matches the mean and covariance of forget-query activations to those of unknown entities, extending locate-then-edit updates from point targets to distributions.
+- [SGNE-CC v2: Editing 205 Weight Columns in DeepSeek-R1-Distill-Qwen-1.5B Improves Greedy Accuracy and Reduces Unfinished Responses](https://doi.org/10.5281/zenodo.24398165) - *Igor M. Zhuk, Technical report (Zenodo). Published 2026-11-20.* Rotates 205 MLP down-projection columns in DeepSeek-R1-Distill-Qwen-1.5B while preserving column norms, curbing reasoning loops and unfinished generations under greedy decoding without retraining. [[Code](https://github.com/Nondual-Observer/deepseek-r1-1.5b-sgne-cc-v2)]
 - [MuEdit: An efficient multi-task editing method towards inter-domain knowledge conflicts](https://arxiv.org/abs/2611.14910) - *Songshi Liang et al., NeurIPS 2026. Published 2026-11-11, 0 citations.* Explains multi-domain edit collapse as a shrinking shared null space and expands it with conflict-aware ordering and low-rank updates (MuEdit).
 - [Capacity Allocation at the Source: Sparse Target Optimization for LLM Knowledge Editing](https://arxiv.org/abs/2611.12995) - *Dongyao Chen et al., NeurIPS 2026. Published 2026-11-08, 0 citations.* Traces cross-edit interference in batched editing to overlapping target vectors and reduces it with sparse targets.
 - [AnyEdit++: Adaptive Long-Form Knowledge Editing via Bayesian Surprise](https://arxiv.org/abs/2606.01053) - *Bowen Tian et al., ICML 2026. Published 2026-05-31, 2 citations.* Long-form knowledge editing that segments targets by surprisal and uses orthogonal anchor keys to limit interference between weight updates (AnyEdit++).
@@ -495,4 +497,4 @@ Contributions are welcome! The list is generated from [`papers.yaml`](papers.yam
 
 To the extent possible under law, the contributors have waived all copyright and related or neighboring rights to this work. See [LICENSE](LICENSE).
 
-<sub>327 papers. This file is generated from `papers.yaml` by `scripts/build_readme.py`; do not edit it by hand.</sub>
+<sub>329 papers. This file is generated from `papers.yaml` by `scripts/build_readme.py`; do not edit it by hand.</sub>
