@@ -77,7 +77,7 @@ categories:
     description: Overviews of one or more of these areas.
 
 # Date of the last citation-count refresh (scripts/refresh_metadata.py).
-citations_updated: '2026-12-06'
+citations_updated: '2026-12-07'
 
 papers:
   - title: Learning to Interpret Weight Differences in Language Models
@@ -255,6 +255,7 @@ papers:
     year: 2026
     date: '2026-11-06'
     url: https://arxiv.org/abs/2611.09559
+    code: https://github.com/butkeraites/llm-written-weights-or
     category: wsp-writing
     citations: 1
     note: Has an LLM write small scoring networks for column generation and MILP branching in exact optimization solvers.
@@ -279,6 +280,7 @@ papers:
     year: 2026
     date: '2026-11-09'
     url: https://arxiv.org/abs/2611.12066
+    code: https://github.com/MaximilianLindholz/weight-space-programming-medical
     category: wsp-writing
     citations: 7
     note: Has LLMs write the weights of medical image classifiers from medical knowledge alone, asking whether training data is needed at all.
@@ -295,6 +297,7 @@ papers:
     year: 2026
     date: '2026-11-12'
     url: https://arxiv.org/abs/2611.16981
+    code: https://github.com/JensLehmann/weight-space-programming-games
     category: wsp-writing
     citations: 5
     note: LLM writers compile known game rules directly into the weights of compact recurrent agents that generalize to unseen levels.
@@ -360,6 +363,7 @@ papers:
     year: 2026
     date: '2026-01-20'
     url: https://arxiv.org/abs/2601.14532
+    code: https://github.com/cheongalc/search-self-edit-strategies
     category: wsp-self-editing
     citations: 2
     note: Lets an LLM choose its own self-edit strategy and hyperparameters, deciding from task feedback how its weights should be updated.
@@ -376,6 +380,7 @@ papers:
     year: 2026
     date: '2026-11-05'
     url: https://arxiv.org/abs/2611.07847
+    code: https://github.com/Chth1z/llm-clinical-network-audit
     category: wsp-critiques
     citations: 8
     note: Separates an LLM reading weights in its prompt from an LLM running code on them, and shows that reliable auditing of clinical networks comes from computation, not weight access.
@@ -471,7 +476,7 @@ papers:
     url: https://arxiv.org/abs/2104.08164
     code: https://github.com/nicola-decao/KnowledgeEditor
     category: model-editing
-    citations: 807
+    citations: 806
     note: Learns a hypernetwork that predicts a constrained weight update to change one fact while preserving the rest of the model (KnowledgeEditor).
   - title: Knowledge Neurons in Pretrained Transformers
     authors: Damai Dai et al.
@@ -511,7 +516,7 @@ papers:
     url: https://arxiv.org/abs/2202.05262
     code: https://github.com/kmeng01/rome
     category: model-editing
-    citations: 3956
+    citations: 3962
     note: Locates factual recall in mid-layer MLPs and rewrites a single fact with a closed-form rank-one weight update (ROME), the template for most later locate-then-edit methods.
   - title: Mass-Editing Memory in a Transformer
     authors: Kevin Meng et al.
@@ -521,7 +526,7 @@ papers:
     url: https://arxiv.org/abs/2210.07229
     code: https://github.com/kmeng01/memit
     category: model-editing
-    citations: 1448
+    citations: 1449
     note: Extends ROME to thousands of simultaneous edits by spreading a least-squares weight update across several MLP layers (MEMIT).
   - title: 'Transformer-Patcher: One Mistake worth One Neuron'
     authors: Zeyu Huang et al.
@@ -1009,7 +1014,7 @@ papers:
     url: https://arxiv.org/abs/2203.05482
     code: https://github.com/mlfoundations/model-soups
     category: task-arithmetic-merging
-    citations: 2033
+    citations: 2035
     note: Shows that averaging the weights of several fine-tuned models beats selecting the best one, establishing weight-space ensembling (model soups).
   - title: 'Git Re-Basin: Merging Models modulo Permutation Symmetries'
     authors: Samuel K. Ainsworth et al.
@@ -1029,7 +1034,7 @@ papers:
     url: https://arxiv.org/abs/2212.04089
     code: https://github.com/mlfoundations/task_vectors
     category: task-arithmetic-merging
-    citations: 1521
+    citations: 1524
     note: Introduces task vectors, the weight difference from fine-tuning, and shows that adding, negating, and combining them edits model behaviour.
   - title: Dataless Knowledge Fusion by Merging Weights of Language Models
     authors: Xisen Jin et al.
@@ -1066,7 +1071,7 @@ papers:
     url: https://arxiv.org/abs/2306.01708
     code: https://github.com/prateeky2806/ties-merging
     category: task-arithmetic-merging
-    citations: 1200
+    citations: 1201
     note: Resolves interference between task vectors by trimming small deltas and electing a sign per parameter before merging (TIES-Merging).
   - title: 'LoraHub: Efficient Cross-Task Generalization via Dynamic LoRA Composition'
     authors: Chengsong Huang et al.
@@ -1173,7 +1178,7 @@ papers:
     date: '2025-05-17'
     url: https://arxiv.org/abs/2505.12082
     category: task-arithmetic-merging
-    citations: 45
+    citations: 44
     note: Merges checkpoints during LLM pre-training and shows that the merges predict the gains of learning-rate annealing.
   - title: Generalized Linear Mode Connectivity for Transformers
     authors: Alexander Theus et al.
@@ -1643,7 +1648,7 @@ papers:
     venue: ICLR 2017
     url: https://arxiv.org/abs/1609.09106
     category: weight-generation
-    citations: 2184
+    citations: 2186
     note: Introduces hypernetworks, small networks that generate the weights of a larger main network.
   - title: Parameter Prediction for Unseen Deep Architectures
     authors: Boris Knyazev et al.
@@ -1725,7 +1730,7 @@ papers:
     url: https://arxiv.org/abs/2402.13144
     code: https://github.com/NUS-HPC-AI-Lab/Neural-Network-Diffusion
     category: weight-generation
-    citations: 69
+    citations: 70
     note: Shows that a latent diffusion model trained on checkpoints generates high-performing network parameters (p-diff).
   - title: Diffusion-Based Neural Network Weights Generation
     authors: Bedionita Soro et al.
@@ -1800,7 +1805,7 @@ papers:
     date: '2025-06-19'
     url: https://arxiv.org/abs/2506.16406
     category: weight-generation
-    citations: 33
+    citations: 34
     note: Maps a handful of unlabeled task prompts directly to full LoRA weight sets with a generator, skipping per-task training.
   - title: 'Text2Weight: Bridging Natural Language and Neural Network Weight Spaces'
     authors: Bowen Tian et al.
@@ -1885,7 +1890,7 @@ papers:
     venue: EMNLP 2021
     url: https://arxiv.org/abs/2012.14913
     category: weight-interpretability
-    citations: 1918
+    citations: 1919
     note: Shows that FFN layers act as key-value memories whose weight rows can be read as input patterns and output distributions, the basis for MLP-targeted editing.
   - title: Transformer Feed-Forward Layers Build Predictions by Promoting Concepts in the Vocabulary Space
     authors: Mor Geva et al.
@@ -2125,7 +2130,7 @@ papers:
     url: https://arxiv.org/abs/2305.14795
     code: https://github.com/princeton-nlp/MQuAKE
     category: benchmarks-datasets
-    citations: 437
+    citations: 438
     note: A multi-hop question benchmark showing that weight-edited models often fail to propagate edited facts to their implications (MQuAKE).
   - title: 'Detecting Edit Failures In Large Language Models: An Improved Specificity Benchmark'
     authors: Jason Hoelscher-Obermaier et al.
@@ -2285,7 +2290,7 @@ papers:
     url: https://arxiv.org/abs/2305.13172
     code: https://github.com/zjunlp/EasyEdit
     category: surveys
-    citations: 533
+    citations: 534
     note: Taxonomy and empirical comparison of LLM editing methods, separating parameter-preserving from parameter-modifying approaches.
   - title: A Brief Review of Hypernetworks in Deep Learning
     authors: Vinod Kumar Chauhan et al.
@@ -2338,7 +2343,7 @@ papers:
     url: https://arxiv.org/abs/2603.10090
     code: https://github.com/Zehong-Wang/Awesome-Weight-Space-Learning
     category: surveys
-    citations: 31
+    citations: 30
     note: Survey of weight-space learning organized into understanding, representing, and generating weights.
   - title: 'Position: Weight Space Should Be a First-Class Generative AI Modality'
     authors: Zhangyang Wang et al.
@@ -2913,7 +2918,7 @@ papers:
     category: benchmarks-datasets
     citations: 0
     note: A benchmark of 65 faulty domain models for LLM weight repair that varies tool access and how much the LLM is told about the fault, showing that repair largely collapses when the LLM sees only the weights.
-  - title: 'Weight-Space Audit of MIT-p50c and DNA Weight Editing (SGNE-CC) on Qwen3.5-0.8B at a 32,768-Token Generation Limit (EN / RU)'
+  - title: Weight-Space Audit of MIT-p50c and DNA Weight Editing (SGNE-CC) on Qwen3.5-0.8B at a 32,768-Token Generation Limit (EN / RU)
     authors: Igor M. Zhuk
     year: 2026
     date: '2026-11-15'
