@@ -3032,3 +3032,11 @@ papers:
     category: wsp-adding
     citations: 0
     note: Treats a network that hosts several installed weight programs like an operating system, logging every update so one program can be removed exactly by replay rather than by subtracting its stale edit.
+  - title: "Can AI Agents Repair Patient World Models?"
+    authors: "Xinye Yang et al."
+    year: 2026
+    date: '2026-11-27'
+    url: https://arxiv.org/abs/2612.13763
+    code: https://github.com/Yangxinyee/patient-wm-agent-repair
+    category: wsp-editing
+    note: Claude and Codex edit the weights of a simulated ICU world model to repair its predicted drug effects, then tests against known effects show failures at unasked doses and on unchecked outputs.
