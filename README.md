@@ -20,9 +20,9 @@ Publication dates are those of the first public version, usually arXiv v1. Citat
 
 ## Contents
 
-- [Weight-Space Programming](#weight-space-programming) (103)
+- [Weight-Space Programming](#weight-space-programming) (104)
   - [Reading Weights](#reading-weights) (9)
-  - [Editing and Repairing Models](#editing-and-repairing-models) (37)
+  - [Editing and Repairing Models](#editing-and-repairing-models) (38)
   - [Adding Capabilities to Trained Models](#adding-capabilities-to-trained-models) (4)
   - [Writing Weights from Scratch](#writing-weights-from-scratch) (18)
   - [Self-Editing Models](#self-editing-models) (7)
@@ -71,6 +71,7 @@ An LLM or agent changes an existing network's weights to fix a failure or change
 - [Weights2Fix: Training-free maintenance of infrastructure segmentation networks by an LLM agent that edits their weights](https://arxiv.org/abs/2612.05434) - *Aisha Ajmal et al., arXiv preprint. Published 2026-12-03, 0 citations.* Applies an LLM weight-editing agent to field maintenance of civil-infrastructure segmentation networks, repairing corrupted, compressed and domain-shifted models in a sandbox that logs and replays every edit, and benchmarks it against rule-based repair and equal-budget random search. [[Code](https://github.com/aishaajmal-sydney/weights2fix)]
 - [PolicyPolish: LLM-Guided Weight Editing of Reinforcement Learning Policies for Dynamic RMSA in Elastic Optical Networks](https://arxiv.org/abs/2612.02938) - *Masayuki Shimoda, arXiv preprint. Published 2026-12-02, 0 citations.* Brings LLM-driven weight editing to network operations, where an LLM refines a trained graph-transformer routing and spectrum-allocation policy directly in its weights using only a few simulation runs as feedback, with no retraining.
 - [Language-model agents map and edit the weights of climate emulators](https://arxiv.org/abs/2611.41428) - *Dmitrii Pantiukhin et al., arXiv preprint. Published 2026-11-30, 0 citations.* Takes agent-driven weight editing to scientific emulators, where supervised LLM agents measure weight sensitivity in weather and climate models and write targeted edits that stop a NeuralGCM blow-up and cut temperature biases in DLESyM and Pangu-Weather.
+- [Can AI Agents Repair Patient World Models?](https://arxiv.org/abs/2612.13763) - *Xinye Yang et al., arXiv preprint. Published 2026-11-27.* Claude and Codex edit the weights of a simulated ICU world model to repair its predicted drug effects, then tests against known effects show failures at unasked doses and on unchecked outputs. [[Code](https://github.com/Yangxinyee/patient-wm-agent-repair)]
 - [Language Models Can Manufacture and Scale Looped Transformers via Weight Rewriting](https://arxiv.org/abs/2611.38273) - *Jiajun Fan et al., arXiv preprint. Published 2026-11-27, 0 citations.* A frontier LLM agent diagnoses why a looped transformer degrades past its trained depth and writes a small readable readout edit into its weights, letting the model keep improving with extra loops without any retraining.
 - [WeightRec: Evolving Sequential Recommenders with LLM-Guided Weight Edits](https://arxiv.org/abs/2611.36398) - *Xu Huang et al., arXiv preprint. Published 2026-11-26, 0 citations.* Has an LLM agent keep a deployed recommender up to date by writing symbolic edit programs over its parameters, validated on later interactions and chained across streaming updates, instead of re-running fine-tuning.
 - [Few-Shot Adaptation of Vision-Language Models via Agentic Model Editing](https://arxiv.org/abs/2611.34036) - *Yusheng Zhao et al., arXiv preprint. Published 2026-11-25, 1 citation.* An LLM agent inspects CLIP's parameters and activations and writes a per-domain adaptation program, including encoder weight edits, that beats prompt and adapter tuning even without backpropagation.
@@ -508,4 +509,4 @@ Contributions are welcome! The list is generated from [`papers.yaml`](papers.yam
 
 To the extent possible under law, the contributors have waived all copyright and related or neighboring rights to this work. See [LICENSE](LICENSE).
 
-<sub>340 papers. This file is generated from `papers.yaml` by `scripts/build_readme.py`; do not edit it by hand.</sub>
+<sub>341 papers. This file is generated from `papers.yaml` by `scripts/build_readme.py`; do not edit it by hand.</sub>
