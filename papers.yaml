@@ -77,7 +77,7 @@ categories:
     description: Overviews of one or more of these areas.
 
 # Date of the last citation-count refresh (scripts/refresh_metadata.py).
-citations_updated: '2026-12-12'
+citations_updated: '2026-12-13'
 
 papers:
   - title: Learning to Interpret Weight Differences in Language Models
@@ -518,7 +518,7 @@ papers:
     url: https://arxiv.org/abs/2202.05262
     code: https://github.com/kmeng01/rome
     category: model-editing
-    citations: 4030
+    citations: 4032
     note: Locates factual recall in mid-layer MLPs and rewrites a single fact with a closed-form rank-one weight update (ROME), the template for most later locate-then-edit methods.
   - title: Mass-Editing Memory in a Transformer
     authors: Kevin Meng et al.
@@ -1020,7 +1020,7 @@ papers:
     url: https://arxiv.org/abs/2203.05482
     code: https://github.com/mlfoundations/model-soups
     category: task-arithmetic-merging
-    citations: 2065
+    citations: 2066
     note: Shows that averaging the weights of several fine-tuned models beats selecting the best one, establishing weight-space ensembling (model soups).
   - title: 'Git Re-Basin: Merging Models modulo Permutation Symmetries'
     authors: Samuel K. Ainsworth et al.
@@ -1040,7 +1040,7 @@ papers:
     url: https://arxiv.org/abs/2212.04089
     code: https://github.com/mlfoundations/task_vectors
     category: task-arithmetic-merging
-    citations: 1559
+    citations: 1560
     note: Introduces task vectors, the weight difference from fine-tuning, and shows that adding, negating, and combining them edits model behaviour.
   - title: Dataless Knowledge Fusion by Merging Weights of Language Models
     authors: Xisen Jin et al.
@@ -1309,6 +1309,7 @@ papers:
     year: 2026
     date: '2026-06-22'
     url: https://arxiv.org/abs/2606.23607
+    code: https://github.com/VILA-Lab/Dual-Learned-Matching
     category: task-arithmetic-merging
     citations: 3
     note: Uses function-preserving weight transformations to reach linear mode connectivity and merging for billion-parameter transformers.
@@ -1578,6 +1579,7 @@ papers:
     year: 2026
     date: '2026-03-16'
     url: https://arxiv.org/abs/2603.15990
+    code: https://github.com/xiaolonghan2000/Weight2Token
     category: weight-space-learning
     citations: 9
     note: Puts LoRA updates in a canonical form and predicts an adapter's behaviour and performance directly from its weights.
@@ -1658,7 +1660,7 @@ papers:
     venue: ICLR 2017
     url: https://arxiv.org/abs/1609.09106
     category: weight-generation
-    citations: 2205
+    citations: 2206
     note: Introduces hypernetworks, small networks that generate the weights of a larger main network.
   - title: Parameter Prediction for Unseen Deep Architectures
     authors: Boris Knyazev et al.
@@ -1731,7 +1733,7 @@ papers:
     venue: CVPR 2024
     url: https://arxiv.org/abs/2307.06949
     category: weight-generation
-    citations: 288
+    citations: 289
     note: A hypernetwork predicts personalization weights for a text-to-image model from a single face image (HyperDreamBooth).
   - title: Neural Network Diffusion
     authors: Kai Wang et al.
@@ -2309,7 +2311,7 @@ papers:
     venue: Artificial Intelligence Review 2024
     url: https://arxiv.org/abs/2306.06955
     category: surveys
-    citations: 230
+    citations: 231
     note: Reviews hypernetworks, the main family of models that write another network's weights.
   - title: 'Knowledge Editing for Large Language Models: A Survey'
     authors: Song Wang et al.
@@ -3128,3 +3130,11 @@ papers:
     category: wsp-security
     citations: 0
     note: Lays out a threat model and taxonomy for one model maliciously editing another's weights, with case studies and a discussion of deployment-path defenses.
+  - title: 'AtlasEdit: From Adaptation Knowledge to Sparse Weight Updates'
+    authors: Dayong Ren and Piaopiao Yu
+    year: 2026
+    date: '2026-11-30'
+    url: https://arxiv.org/abs/2612.00475
+    category: wsp-editing
+    citations: 0
+    note: An LLM reads a diagnostic "weight atlas" of a vision model and writes regional edit programs that numerical optimization turns into screened sparse weight patches, a hybrid of language planning and direct weight writing.
