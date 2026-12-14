@@ -77,7 +77,7 @@ categories:
     description: Overviews of one or more of these areas.
 
 # Date of the last citation-count refresh (scripts/refresh_metadata.py).
-citations_updated: '2026-12-13'
+citations_updated: '2026-12-14'
 
 papers:
   - title: Learning to Interpret Weight Differences in Language Models
@@ -1978,6 +1978,7 @@ papers:
     year: 2025
     date: '2025-06-25'
     url: https://arxiv.org/abs/2506.20790
+    code: https://github.com/goodfire-ai/spd
     category: weight-interpretability
     citations: 16
     note: A more scalable and robust successor to attribution-based parameter decomposition (SPD).
@@ -2063,6 +2064,7 @@ papers:
     year: 2026
     date: '2026-05-14'
     url: https://arxiv.org/abs/2605.15183
+    code: https://github.com/tdooms/tensor-similarity
     category: weight-interpretability
     citations: 1
     note: A symmetry-invariant similarity between tensor-network weights that measures functional equivalence without data.
@@ -2070,6 +2072,7 @@ papers:
     authors: Karn Tiwari et al.
     year: 2026
     date: '2026-06-18'
+    venue: EMNLP 2026
     url: https://arxiv.org/abs/2606.20419
     category: weight-interpretability
     citations: 1
