@@ -82,6 +82,8 @@ queries:
     - "weight space editing"
     - "intra-weight"
     - "weight patch"
+    - "model-space programming"
+    - "zero-gradient repair"
 
 # Example arXiv API call (spaces as %20, quotes as %22, AND as +AND+):
 # https://export.arxiv.org/api/query?search_query=abs:%22model%20editing%22&sortBy=submittedDate&sortOrder=descending&max_results=100
