@@ -80,6 +80,24 @@ categories:
 citations_updated: '2026-12-19'
 
 papers:
+  - title: 'WSP-Harness: Fanning the Sparks of Weight-Space Programming'
+    authors: Jonathan Pacifico
+    year: 2026
+    date: '2026-12-10'
+    venue: Blog post (Hugging Face)
+    url: https://huggingface.co/blog/jpacifico/fanning-the-sparks-of-weight-space-programming
+    code: https://github.com/jpacifico/wsp-harness
+    category: wsp-editing
+    note: An open harness that gives a weight-editing agent interpretability tools and a two-mode evaluation; with the MIT CSAIL study's own LLM, the edited Qwen3.5-0.8B matches the study's best MATH-500 score with half the passes, once by rewiring a single neuron.
+  - title: Qwen3.5-2B-WSP-Astra63-Efficient
+    authors: Jonathan Pacifico
+    year: 2026
+    date: '2026-12-18'
+    venue: Model card (Hugging Face)
+    url: https://huggingface.co/jpacifico/Qwen3.5-2B-WSP-Astra63-Efficient
+    code: https://github.com/jpacifico/wsp-harness
+    category: wsp-editing
+    note: Model card of an agent-written edit of four last-layer MLP neurons in Qwen3.5-2B (0.001% of the weights) that, with thinking enabled, cuts generated tokens by 71% and GPU energy by 76% on GSM8K and lifts MATH-500 from 63.1% to 82.1%, with side effects and limits reported.
   - title: Learning to Interpret Weight Differences in Language Models
     authors: Avichal Goel et al.
     year: 2025
