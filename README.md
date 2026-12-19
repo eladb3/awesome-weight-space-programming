@@ -20,9 +20,9 @@ Publication dates are those of the first public version, usually arXiv v1. Citat
 
 ## Contents
 
-- [Weight-Space Programming](#weight-space-programming) (132)
+- [Weight-Space Programming](#weight-space-programming) (134)
   - [Reading Weights](#reading-weights) (9)
-  - [Editing and Repairing Models](#editing-and-repairing-models) (49)
+  - [Editing and Repairing Models](#editing-and-repairing-models) (51)
   - [Adding Capabilities to Trained Models](#adding-capabilities-to-trained-models) (4)
   - [Writing Weights from Scratch](#writing-weights-from-scratch) (24)
   - [Self-Editing Models](#self-editing-models) (8)
@@ -65,6 +65,7 @@ Models that inspect another network's weights or weight diffs and say what the n
 
 An LLM or agent changes an existing network's weights to fix a failure or change a behaviour.
 
+- [Qwen3.5-2B-WSP-Astra63-Efficient](https://huggingface.co/jpacifico/Qwen3.5-2B-WSP-Astra63-Efficient) - *Jonathan Pacifico, Model card (Hugging Face). Published 2026-12-18.* Model card of an agent-written edit of four last-layer MLP neurons in Qwen3.5-2B (0.001% of the weights) that, with thinking enabled, cuts generated tokens by 71% and GPU energy by 76% on GSM8K and lifts MATH-500 from 63.1% to 82.1%, with side effects and limits reported. [[Code](https://github.com/jpacifico/wsp-harness)]
 - [WorldEdit: Agents Edit the Weights, a Differentiable World Model Checks and Refines Them](https://arxiv.org/abs/2612.21440) - *Jia Luo and Jiaqi Bai, arXiv preprint. Published 2026-12-14, 0 citations.* Pairs agent-written weight-edit programs with a learned differentiable world model that ranks them in imagination and refines them by gradients, to port locomotion and manipulation policies to changed robots, with honest negative results.
 - [MSP: From Weight-Space Programming to Model-Space Programming for Zero-Gradient Repair of Foundation Models](https://arxiv.org/abs/2612.20369) - *Dengzhe Hou and Kazunori D Yamada, arXiv preprint. Published 2026-12-13, 0 citations.* Lets agent-written patches change a model's architecture as well as its weights, or abstain, and shows with a 23-task benchmark that some failures lie outside what weight-only edits can reach.
 - [Weight-Space Programming for Autonomous Driving: From Benchmarks to a Real Car](https://arxiv.org/abs/2612.19363) - *Bhanuteja Vadlamudi et al., arXiv preprint. Published 2026-12-11, 0 citations.* Applies agent weight editing to end-to-end and vision-language driving planners in open loop, closed loop and on a model car, and maps when edits transfer across traffic conditions and when they do not.
@@ -73,6 +74,7 @@ An LLM or agent changes an existing network's weights to fix a failure or change
 - [Learn, Then Edit: LLM-Agent Weight-Space Programming for Continual VLA Learning](https://arxiv.org/abs/2612.16706) - *Zirui Li et al., arXiv preprint. Published 2026-12-10, 1 citation.* Pairs gradient LoRA learning with an agent-written gating program over the adapter weights, so a VLA policy picks up new tasks while most of the forgetting of old ones is undone.
 - [UnWSP: Discovering Concept Unlearning Interventions through Weight-Space Programming](https://arxiv.org/abs/2612.16657) - *Ashutosh Ranjan et al., arXiv preprint. Published 2026-12-10, 0 citations.* Lets an LLM editor write and refine weight-editing programs for concept erasure in Stable Diffusion, and catalogues where the discovered edits land and which shortcuts they exploit.
 - [DriveSurgeon: LLM Agents Repair Autonomous Driving Policies by Weight Space Editing](https://arxiv.org/abs/2612.16385) - *Zirui Li et al., arXiv preprint. Published 2026-12-10, 1 citation.* Brings agent-driven weight repair to end-to-end driving, where an LLM rewires a dead neuron of a frozen CARLA policy into a cut-in detector that triggers braking, and the fix generalizes to unseen towns.
+- [WSP-Harness: Fanning the Sparks of Weight-Space Programming](https://huggingface.co/blog/jpacifico/fanning-the-sparks-of-weight-space-programming) - *Jonathan Pacifico, Blog post (Hugging Face). Published 2026-12-10.* An open harness that gives a weight-editing agent interpretability tools and a two-mode evaluation; with the MIT CSAIL study's own LLM, the edited Qwen3.5-0.8B matches the study's best MATH-500 score with half the passes, once by rewiring a single neuron. [[Code](https://github.com/jpacifico/wsp-harness)]
 - [From Diagnosis to Repair: An Empirical Study of Weight-Space Programming](https://arxiv.org/abs/2612.14947) - *Fabian Schmeisser et al., arXiv preprint. Published 2026-12-09, 0 citations.* Tests a frontier LLM and three open models at gradient-free repair of faulty and class-imbalanced MNIST classifiers, finding the accepted fixes land almost entirely in the output layer and roughly match targeted fine-tuning.
 - [Large Language Models Can Edit Robot Policies in Weight Space](https://arxiv.org/abs/2612.14417) - *Sungmin Cho et al., arXiv preprint. Published 2026-12-09, 1 citation.* Lets the reasoning half of a dual-system robot rewrite the weights of its deployed locomotion controller on the fly, recovering from unseen sensor and actuator faults in 30 of 32 cases where gradient fine-tuning mostly fails.
 - [AgentMimic: Cross-Embodiment Transfer for Humanoid Whole-Body Control with Agentic Weight Editing](https://arxiv.org/abs/2612.12289) - *Jason Chen et al., arXiv preprint. Published 2026-12-08, 0 citations.* A team of LLM agents studies a humanoid tracking policy in simulation and edits its weights to move it to a robot with a different body, replacing retraining with validated real-world transfer.
@@ -553,4 +555,4 @@ Contributions are welcome! The list is generated from [`papers.yaml`](papers.yam
 
 To the extent possible under law, the contributors have waived all copyright and related or neighboring rights to this work. See [LICENSE](LICENSE).
 
-<sub>385 papers. This file is generated from `papers.yaml` by `scripts/build_readme.py`; do not edit it by hand.</sub>
+<sub>387 papers. This file is generated from `papers.yaml` by `scripts/build_readme.py`; do not edit it by hand.</sub>
