@@ -27,6 +27,7 @@ queries:
     - "weight averaging"
     - "permutation symmetry"
     - "merging LoRA"
+    - "merging the weights"
   weight-space-learning:
     - "weight space"
     - "weight-space"
@@ -87,6 +88,8 @@ queries:
     - "weight patch"
     - "model-space programming"
     - "zero-gradient repair"
+    - "program their numerical coefficients"
+    - "weight-space synthesis"
 
 # Example arXiv API call (spaces as %20, quotes as %22, AND as +AND+):
 # https://export.arxiv.org/api/query?search_query=abs:%22model%20editing%22&sortBy=submittedDate&sortOrder=descending&max_results=100
