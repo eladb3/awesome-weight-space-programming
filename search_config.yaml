@@ -19,6 +19,8 @@ queries:
     - "MEMIT"
     - "knowledge erasure"
     - "model edits"
+    - "knowledge injection"
+    - "function-preserving"
     - '"unlearning" AND "closed-form"'
   task-arithmetic-merging:
     - "task vector"
