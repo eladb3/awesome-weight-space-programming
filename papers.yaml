@@ -77,7 +77,7 @@ categories:
     description: Overviews of one or more of these areas.
 
 # Date of the last citation-count refresh (scripts/refresh_metadata.py).
-citations_updated: '2026-12-26'
+citations_updated: '2026-12-27'
 
 papers:
   - title: Learning to Interpret Weight Differences in Language Models
@@ -520,7 +520,7 @@ papers:
     url: https://arxiv.org/abs/2110.11309
     code: https://github.com/eric-mitchell/mend
     category: model-editing
-    citations: 706
+    citations: 708
     note: Trains small hypernetworks that map a fine-tuning gradient to a low-rank weight edit, making single-fact edits fast on large models (MEND).
   - title: Editing a classifier by rewriting its prediction rules
     authors: Shibani Santurkar et al.
@@ -540,7 +540,7 @@ papers:
     url: https://arxiv.org/abs/2202.05262
     code: https://github.com/kmeng01/rome
     category: model-editing
-    citations: 4196
+    citations: 4201
     note: Locates factual recall in mid-layer MLPs and rewrites a single fact with a closed-form rank-one weight update (ROME), the template for most later locate-then-edit methods.
   - title: Mass-Editing Memory in a Transformer
     authors: Kevin Meng et al.
@@ -550,7 +550,7 @@ papers:
     url: https://arxiv.org/abs/2210.07229
     code: https://github.com/kmeng01/memit
     category: model-editing
-    citations: 1533
+    citations: 1536
     note: Extends ROME to thousands of simultaneous edits by spreading a least-squares weight update across several MLP layers (MEMIT).
   - title: 'Transformer-Patcher: One Mistake worth One Neuron'
     authors: Zeyu Huang et al.
@@ -610,7 +610,7 @@ papers:
     url: https://arxiv.org/abs/2308.14761
     code: https://github.com/rohitgandikota/unified-concept-editing
     category: model-editing
-    citations: 558
+    citations: 559
     note: Gives a single closed-form cross-attention weight update that erases, debiases, or moderates many concepts in a diffusion model at once (UCE).
   - title: Massive Editing for Large Language Models via Meta Learning
     authors: Chenmien Tan et al.
@@ -650,7 +650,7 @@ papers:
     url: https://arxiv.org/abs/2405.14768
     code: https://github.com/zjunlp/EasyEdit
     category: model-editing
-    citations: 165
+    citations: 166
     note: Routes lifelong edits into a side copy of an FFN weight matrix, sharded across subspaces and merged, to balance reliability and locality (WISE).
   - title: 'AlphaEdit: Null-Space Constrained Knowledge Editing for Language Models'
     authors: Junfeng Fang et al.
@@ -660,7 +660,7 @@ papers:
     url: https://arxiv.org/abs/2410.02355
     code: https://github.com/jianghoucheng/AlphaEdit
     category: model-editing
-    citations: 411
+    citations: 412
     note: Projects each locate-then-edit weight update onto the null space of preserved knowledge, which greatly reduces damage from sequential edits (AlphaEdit).
   - title: 'AnyEdit: Edit Any Knowledge Encoded in Language Models'
     authors: Houcheng Jiang et al.
@@ -871,7 +871,7 @@ papers:
     url: https://arxiv.org/abs/2401.04700
     code: https://github.com/JasonForJoy/Model-Editing-Hurt
     category: editing-analysis
-    citations: 175
+    citations: 176
     note: Measures how weight editing damages general abilities, traces it to overfitting of edited weights, and regularizes the edit to prevent it.
   - title: Model Editing at Scale leads to Gradual and Catastrophic Forgetting
     authors: Akshat Gupta et al.
@@ -880,7 +880,7 @@ papers:
     venue: Findings of ACL 2024
     url: https://arxiv.org/abs/2401.07453
     category: editing-analysis
-    citations: 137
+    citations: 138
     note: Shows that sequential ROME and MEMIT edits first erode and then abruptly collapse model ability.
   - title: 'The Butterfly Effect of Model Editing: Few Edits Can Trigger Large Language Models Collapse'
     authors: Wanli Yang et al.
@@ -890,7 +890,7 @@ papers:
     url: https://arxiv.org/abs/2402.09656
     code: https://github.com/WanliYoung/Collapse-in-Model-Editing
     category: editing-analysis
-    citations: 78
+    citations: 79
     note: Shows that even a single locate-then-edit weight update can collapse an LLM, and proposes perplexity as a cheap collapse signal.
   - title: 'Rebuilding ROME : Resolving Model Collapse during Sequential Model Editing'
     authors: Akshat Gupta et al.
@@ -900,7 +900,7 @@ papers:
     url: https://arxiv.org/abs/2403.07175
     code: https://github.com/scalable-model-editing/rebuilding-rome
     category: editing-analysis
-    citations: 75
+    citations: 76
     note: Traces sudden ROME collapse to an implementation asymmetry in the key vectors and fixes it (r-ROME), showing that collapse comes from the edit's form.
   - title: 'The Mirage of Model Editing: Revisiting Evaluation in the Wild'
     authors: Wanli Yang et al.
@@ -910,7 +910,7 @@ papers:
     url: https://arxiv.org/abs/2502.11177
     code: https://github.com/WanliYoung/Revisit-Editing-Evaluation
     category: editing-analysis
-    citations: 41
+    citations: 42
     note: Re-evaluates popular editors in realistic generation settings and finds their reported success largely disappears.
   - title: Bilinear representation mitigates reversal curse and enables consistent model editing
     authors: Dong-Kyum Kim et al.
@@ -943,6 +943,7 @@ papers:
     date: '2025-11-08'
     venue: KDD 2026
     url: https://arxiv.org/abs/2511.05852
+    code: https://github.com/Cheng-Yinjie/edit_decay_KDD
     category: editing-analysis
     citations: 2
     note: Large-scale study showing that AlphaEdit, MEMIT, and other weight edits decay under later fine-tuning.
@@ -960,6 +961,7 @@ papers:
     year: 2026
     date: '2026-01-30'
     url: https://arxiv.org/abs/2602.02543
+    code: https://github.com/SasyaTitech/NAS
     category: editing-analysis
     citations: 4
     note: Models sequential locate-then-edit failure as a positive norm-feedback loop and shows that anchoring value norms greatly extends the editing horizon.
@@ -999,6 +1001,7 @@ papers:
     date: '2026-04-18'
     venue: Findings of ACL 2026
     url: https://arxiv.org/abs/2605.28839
+    code: https://github.com/holmov1/one-mask-ke
     category: editing-analysis
     citations: 6
     note: 'Shows that one binary mask over the edited weights reverses most ROME and MEMIT edits: the edits suppress old facts rather than overwrite them.'
@@ -1008,6 +1011,7 @@ papers:
     date: '2026-05-30'
     venue: ICML 2026
     url: https://arxiv.org/abs/2606.00570
+    code: https://github.com/ECNU-Text-Computing/Revisiting-Parameter-Based-Knowledge-Editing
     category: editing-analysis
     citations: 1
     note: Argues from dimensional collapse that localized weight edits cause global interference, with evidence that retrieval beats parameter editors in realistic tests.
@@ -1027,6 +1031,7 @@ papers:
     date: '2026-06-22'
     venue: NeurIPS 2026
     url: https://arxiv.org/abs/2606.23276
+    code: https://github.com/FloofCat/fragile-edits
     category: editing-analysis
     citations: 1
     note: Shows that low-rank edits hide rather than erase old knowledge, which adversarial elicitation can recover.
@@ -1036,6 +1041,7 @@ papers:
     date: '2026-09-02'
     venue: Findings of EMNLP 2026
     url: https://arxiv.org/abs/2609.02091
+    code: https://github.com/marvinhehehe/spectral-reverse
     category: editing-analysis
     citations: 1
     note: Finds individual edits concentrated in a few singular components of the update, so they can be removed one at a time.
@@ -1055,8 +1061,9 @@ papers:
     date: '2021-11-18'
     venue: NeurIPS 2022
     url: https://arxiv.org/abs/2111.09832
+    code: https://github.com/mmatena/model_merging
     category: task-arithmetic-merging
-    citations: 851
+    citations: 852
     note: Frames merging as combining posteriors and weights each parameter by its Fisher information when averaging models.
   - title: 'Model soups: averaging weights of multiple fine-tuned models improves accuracy without increasing inference time'
     authors: Mitchell Wortsman et al.
@@ -1066,7 +1073,7 @@ papers:
     url: https://arxiv.org/abs/2203.05482
     code: https://github.com/mlfoundations/model-soups
     category: task-arithmetic-merging
-    citations: 2146
+    citations: 2148
     note: Shows that averaging the weights of several fine-tuned models beats selecting the best one, establishing weight-space ensembling (model soups).
   - title: 'Git Re-Basin: Merging Models modulo Permutation Symmetries'
     authors: Samuel K. Ainsworth et al.
@@ -1076,7 +1083,7 @@ papers:
     url: https://arxiv.org/abs/2209.04836
     code: https://github.com/samuela/git-re-basin
     category: task-arithmetic-merging
-    citations: 675
+    citations: 677
     note: Permutes one network's neurons to match another's so independently trained models land in one basin and can be merged (Git Re-Basin).
   - title: Editing Models with Task Arithmetic
     authors: Gabriel Ilharco et al.
@@ -1086,7 +1093,7 @@ papers:
     url: https://arxiv.org/abs/2212.04089
     code: https://github.com/mlfoundations/task_vectors
     category: task-arithmetic-merging
-    citations: 1629
+    citations: 1630
     note: Introduces task vectors, the weight difference from fine-tuning, and shows that adding, negating, and combining them edits model behaviour.
   - title: Dataless Knowledge Fusion by Merging Weights of Language Models
     authors: Xisen Jin et al.
@@ -1134,7 +1141,7 @@ papers:
     url: https://arxiv.org/abs/2307.13269
     code: https://github.com/sail-sg/lorahub
     category: task-arithmetic-merging
-    citations: 505
+    citations: 506
     note: Composes many LoRA modules for a new task with a few examples and gradient-free search over the combination weights (LoraHub).
   - title: 'AdaMerging: Adaptive Model Merging for Multi-Task Learning'
     authors: Enneng Yang et al.
@@ -1723,7 +1730,7 @@ papers:
     venue: ICLR 2017
     url: https://arxiv.org/abs/1609.09106
     category: weight-generation
-    citations: 2241
+    citations: 2240
     note: Introduces hypernetworks, small networks that generate the weights of a larger main network.
   - title: Parameter Prediction for Unseen Deep Architectures
     authors: Boris Knyazev et al.
@@ -1970,7 +1977,7 @@ papers:
     venue: EMNLP 2021
     url: https://arxiv.org/abs/2012.14913
     category: weight-interpretability
-    citations: 1985
+    citations: 1988
     note: Shows that FFN layers act as key-value memories whose weight rows can be read as input patterns and output distributions, the basis for MLP-targeted editing.
   - title: Transformer Feed-Forward Layers Build Predictions by Promoting Concepts in the Vocabulary Space
     authors: Mor Geva et al.
@@ -2234,7 +2241,7 @@ papers:
     venue: TACL 2024
     url: https://arxiv.org/abs/2307.12976
     category: benchmarks-datasets
-    citations: 402
+    citations: 403
     note: Evaluates whether an edited fact's logical ripple effects are updated too (RippleEdits).
   - title: 'EasyEdit: An Easy-to-use Knowledge Editing Framework for Large Language Models'
     authors: Peng Wang et al.
@@ -2382,7 +2389,7 @@ papers:
     url: https://arxiv.org/abs/2305.13172
     code: https://github.com/zjunlp/EasyEdit
     category: surveys
-    citations: 548
+    citations: 549
     note: Taxonomy and empirical comparison of LLM editing methods, separating parameter-preserving from parameter-modifying approaches.
   - title: A Brief Review of Hypernetworks in Deep Learning
     authors: Vinod Kumar Chauhan et al.
@@ -2400,7 +2407,7 @@ papers:
     venue: ACM Computing Surveys
     url: https://arxiv.org/abs/2310.16218
     category: surveys
-    citations: 316
+    citations: 317
     note: Broad survey of knowledge editing for LLMs, organized by where and how the edit is stored.
   - title: 'Model Merging in LLMs, MLLMs, and Beyond: Methods, Theories, Applications and Opportunities'
     authors: Enneng Yang et al.
@@ -2418,7 +2425,7 @@ papers:
     venue: TMLR
     url: https://arxiv.org/abs/2506.13018
     category: surveys
-    citations: 50
+    citations: 51
     note: Surveys parameter-space symmetries and their consequences for merging, optimization, and networks that process weights.
   - title: 'Model Merging in the Era of Large Language Models: Methods, Applications, and Future Directions'
     authors: Mingyang Song and Mao Zheng
@@ -3884,3 +3891,10 @@ papers:
     category: benchmarks-datasets
     citations: 0
     note: A tool and edit-event dataset for keeping knowledge stored in adapters up to date, recompiling only the parameter blocks whose source text was revised.
+  - title: Support-Safe Functional Spectra for Gauge-Invariant Language Model Interventions
+    authors: Sihua Fu
+    year: 2026
+    date: '2026-12-23'
+    url: https://arxiv.org/abs/2612.38454
+    category: editing-analysis
+    note: Shows that the weight directions an edit should target can flip with the budget used to price it, and derives low-rank editors whose choice survives SwiGLU channel rescaling.
