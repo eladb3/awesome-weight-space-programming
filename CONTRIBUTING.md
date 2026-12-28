@@ -43,7 +43,7 @@ Out of scope: ordinary fine-tuning, PEFT methods that are only a training recipe
    python scripts/build_readme.py --check
    ```
 
-6. Commit `papers.yaml` and `README.md` together and open a pull request.
+6. Commit `papers.yaml` and `README.md` together and open a pull request. The daily maintenance run reviews open pull requests: it checks each paper against its arXiv or publisher page and merges the pull request, or asks for changes if a paper is out of scope or cannot be verified. Pull requests that touch anything other than `papers.yaml`, `README.md` or `search_config.yaml` are left for the maintainer.
 
 ## Field rules
 
