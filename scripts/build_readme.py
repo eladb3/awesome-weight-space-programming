@@ -17,6 +17,7 @@ import re
 import sys
 from datetime import date
 from pathlib import Path
+from urllib.parse import quote
 
 import yaml
 
@@ -142,64 +143,169 @@ def sort_key(p: dict):
     return (-int(p["date"].replace("-", "")), -int(yymm), -int(num), p["title"].lower())
 
 
+REPO = "eladb3/awesome-weight-space-programming"
+GITHUB_RE = re.compile(r"^https://github\.com/([\w.-]+)/([\w.-]+?)(?:\.git)?/?$")
+GROUP_EMOJI = {"wsp": "🧠", "foundations": "🧱", "resources": "🧰"}
+TOP_N = 10
+
+
+def badge_text(s: str) -> str:
+    """Escape text for a shields.io static badge path segment (safe inside a Markdown link)."""
+    return quote(s.replace("-", "--").replace("_", "__").replace(" ", "_"), safe="")
+
+
+def venue_badge(p: dict) -> str:
+    venue = p.get("venue")
+    aid = arxiv_id(p["url"])
+    if venue and venue.startswith("Blog post"):
+        label, color = venue, "orange"
+    elif venue:
+        label, color = venue, "blue"
+    elif aid:
+        return f"[![arXiv](https://img.shields.io/badge/arXiv-{aid}-b31b1b?style=flat-square&logo=arxiv&logoColor=white)]({p['url']})"
+    else:
+        label, color = "Preprint", "lightgrey"
+    return f"[![{label}](https://img.shields.io/badge/{badge_text(label)}-{color}?style=flat-square)]({p['url']})"
+
+
+def code_badge(p: dict) -> str:
+    code = p.get("code")
+    if not code:
+        return ""
+    m = GITHUB_RE.match(code)
+    if m:
+        owner, repo = m.groups()
+        img = f"https://img.shields.io/github/stars/{owner}/{repo}?style=flat-square&logo=github&label=Code"
+    else:
+        img = "https://img.shields.io/badge/Code-available-success?style=flat-square"
+    return f" [![Code]({img})]({code})"
+
+
+def cite_text(p: dict) -> str:
+    if "citations" not in p:
+        return ""
+    n = p["citations"]
+    return f" · {n:,} citation{'s' if n != 1 else ''}"
+
+
 def render_entry(p: dict) -> str:
-    venue = p.get("venue", "arXiv preprint")
-    authors = p["authors"]
-    meta = f"{authors}, {venue}. Published {p['date']}"
-    if "citations" in p:
-        n = p["citations"]
-        meta += f", {n:,} citation{'s' if n != 1 else ''}"
-    line = f"- [{p['title']}]({p['url']}) - *{meta}.* {p['note']}"
-    if p.get("code"):
-        line += f" [[Code]({p['code']})]"
-    return line
+    return (
+        f"- **[{p['title']}]({p['url']})** {venue_badge(p)}{code_badge(p)}<br>\n"
+        f"  <sub>*{p['authors']}* · {p['date']}{cite_text(p)}</sub><br>\n"
+        f"  {p['note']}\n"
+    )
+
+
+def anchor(title: str) -> str:
+    return f'<a id="{slugify(title)}"></a>'
+
+
+def render_table(rows: list[dict], cat_title: dict) -> list[str]:
+    out = ["| Paper | Section | Published | Citations |", "|---|---|---|---:|"]
+    for p in rows:
+        t = cat_title[p["category"]]
+        c = f"{p['citations']:,}" if "citations" in p else "–"
+        out.append(f"| [{p['title']}]({p['url']}) | [{t}](#{slugify(t)}) | {p['date']} | {c} |")
+    return out
 
 
 def render(data: dict) -> str:
-    header = TEMPLATE.read_text(encoding="utf-8").rstrip() + "\n"
+    header = TEMPLATE.read_text(encoding="utf-8").strip() + "\n"
     cats = data["categories"]
     papers = data["papers"]
     by_cat = {c["id"]: [] for c in cats}
     for p in papers:
         by_cat[p["category"]].append(p)
+    cat_title = {c["id"]: c["title"] for c in cats}
 
     groups = data["groups"]
     cats_in = {g["id"]: [c for c in cats if c["group"] == g["id"]] for g in groups}
+    wsp_ids = {c["id"] for c in cats_in.get("wsp", [])}
+    wsp_papers = [p for p in papers if p["category"] in wsp_ids]
+    n_code = sum(1 for p in papers if p.get("code"))
 
-    out = [header]
+    def gtitle(g):
+        e = GROUP_EMOJI.get(g["id"])
+        return f"{e} {g['title']}" if e else g["title"]
+
+    out = [
+        '<h1 align="center">Awesome Weight-Space Programming</h1>\n',
+        '<p align="center">\n'
+        '  <em>A curated, verified, daily-updated list of papers on reading, editing, and writing the weights of neural networks directly.</em>\n'
+        '</p>\n',
+        '<p align="center">\n'
+        '  <a href="https://awesome.re"><img src="https://awesome.re/badge-flat2.svg" alt="Awesome" /></a>\n'
+        f'  <a href="#contents"><img src="https://img.shields.io/badge/papers-{len(papers)}-0B6E99?style=flat-square" alt="{len(papers)} papers" /></a>\n'
+        f'  <a href="https://github.com/{REPO}/commits/main"><img src="https://img.shields.io/github/last-commit/{REPO}?style=flat-square&logo=github&label=updated" alt="Last update" /></a>\n'
+        f'  <a href="https://github.com/{REPO}/stargazers"><img src="https://img.shields.io/github/stars/{REPO}?style=flat-square&logo=github" alt="GitHub stars" /></a>\n'
+        f'  <a href="https://github.com/{REPO}/actions/workflows/check.yml"><img src="https://img.shields.io/github/actions/workflow/status/{REPO}/check.yml?branch=main&style=flat-square&label=check" alt="Check" /></a>\n'
+        '  <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC0-lightgrey?style=flat-square" alt="CC0 license" /></a>\n'
+        '</p>\n',
+        '<p align="center">\n  <sub>\n    '
+        + " ·\n    ".join(
+            [f'<a href="#{slugify("Start Here")}">Start Here</a>']
+            + [f'<a href="#{slugify(g["title"])}">{g["title"]}</a>' for g in groups]
+            + ['<a href="CONTRIBUTING.md">Contribute</a>']
+        )
+        + "\n  </sub>\n</p>\n",
+        header,
+    ]
+
     when = data.get("citations_updated")
+    out.append(anchor("Start Here"))
+    out.append("## 🚀 Start Here\n")
     out.append(
+        f"**{len(papers)} papers** · **{len(wsp_papers)}** on weight-space programming itself · **{n_code}** with code. "
         "Publication dates are those of the first public version, usually arXiv v1."
         + (f" Citation counts are from [Semantic Scholar](https://www.semanticscholar.org/), updated {when}." if when else "")
         + "\n"
     )
-    out.append("## Contents\n")
+    out.append("### 🔥 Most-cited weight-space programming papers\n")
+    cited = sorted((p for p in wsp_papers if "citations" in p), key=lambda p: (-p["citations"], sort_key(p)))[:TOP_N]
+    out += render_table(cited, cat_title) + [""]
+    out.append("### 🆕 Newest weight-space programming papers\n")
+    out += render_table(sorted(wsp_papers, key=sort_key)[:TOP_N], cat_title) + [""]
+
+    out.append(anchor("Contents"))
+    out.append("## 📚 Contents\n")
+    out.append("| Section | Papers |\n|---|---:|")
     for g in groups:
         n = sum(len(by_cat[c["id"]]) for c in cats_in[g["id"]])
-        out.append(f"- [{g['title']}](#{slugify(g['title'])}) ({n})")
+        out.append(f"| **[{gtitle(g)}](#{slugify(g['title'])})** | **{n}** |")
         for c in cats_in[g["id"]]:
-            out.append(f"  - [{c['title']}](#{slugify(c['title'])}) ({len(by_cat[c['id']])})")
-    out.append("- [Contributing](#contributing)")
-    out.append("- [License](#license)\n")
+            out.append(f"| &emsp;[{c['title']}](#{slugify(c['title'])}) | {len(by_cat[c['id']])} |")
+    out.append("")
 
     for g in groups:
-        out.append(f"## {g['title']}\n")
-        out.append(f"{g['description'].strip()}\n")
+        out.append(anchor(g["title"]))
+        out.append(f"## {gtitle(g)}\n")
+        out.append(f"> {g['description'].strip()}\n")
         for c in cats_in[g["id"]]:
-            out.append(f"### {c['title']}\n")
-            out.append(f"{c['description'].strip()}\n")
+            out.append(anchor(c["title"]))
+            out.append(f"### {c['title']} ({len(by_cat[c['id']])})\n")
+            out.append(f"*{c['description'].strip()}*\n")
             for p in sorted(by_cat[c["id"]], key=sort_key):
                 out.append(render_entry(p))
-            out.append("")
-            out.append("**[⬆ back to top](#contents)**\n")
+            out.append('<p align="right"><a href="#contents">⬆ back to contents</a></p>\n')
 
-    out.append("## Contributing\n")
+    out.append(anchor("Contributing"))
+    out.append("## 🤝 Contributing\n")
     out.append(
         "Contributions are welcome! The list is generated from [`papers.yaml`](papers.yaml): "
         "add an entry there, run `python scripts/build_readme.py`, and open a pull request. "
-        "See [CONTRIBUTING.md](CONTRIBUTING.md) for the scope and the entry format.\n"
+        "See [CONTRIBUTING.md](CONTRIBUTING.md) for the scope and the entry format. "
+        "Open pull requests are reviewed by the daily maintenance run.\n"
     )
-    out.append("## License\n")
+    out.append(anchor("Star History"))
+    out.append("## ⭐ Star History\n")
+    out.append(
+        '<p align="center">\n'
+        f'  <a href="https://star-history.com/#{REPO}&Date">\n'
+        f'    <img src="https://api.star-history.com/svg?repos={REPO}&type=Date" alt="Star history chart" width="600" />\n'
+        "  </a>\n</p>\n"
+    )
+    out.append(anchor("License"))
+    out.append("## 📄 License\n")
     out.append(
         "[![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)\n\n"
         "To the extent possible under law, the contributors have waived all copyright and related "
