@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://awesome.re"><img src="https://awesome.re/badge-flat2.svg" alt="Awesome" /></a>
-  <a href="#contents"><img src="https://img.shields.io/badge/papers-433-0B6E99?style=flat-square" alt="433 papers" /></a>
+  <a href="#contents"><img src="https://img.shields.io/badge/papers-434-0B6E99?style=flat-square" alt="434 papers" /></a>
   <a href="https://github.com/eladb3/awesome-weight-space-programming/commits/main"><img src="https://img.shields.io/github/last-commit/eladb3/awesome-weight-space-programming?style=flat-square&logo=github&label=updated" alt="Last update" /></a>
   <a href="https://github.com/eladb3/awesome-weight-space-programming/stargazers"><img src="https://img.shields.io/github/stars/eladb3/awesome-weight-space-programming?style=flat-square&logo=github" alt="GitHub stars" /></a>
   <a href="https://github.com/eladb3/awesome-weight-space-programming/actions/workflows/check.yml"><img src="https://img.shields.io/github/actions/workflow/status/eladb3/awesome-weight-space-programming/check.yml?branch=main&style=flat-square&label=check" alt="Check" /></a>
@@ -38,7 +38,7 @@ Entries are sorted newest first within each section. Every entry has been checke
 <a id="start-here"></a>
 ## 🚀 Start Here
 
-**433 papers** · **149** on weight-space programming itself · **205** with code. Publication dates are those of the first public version, usually arXiv v1. Citation counts are from [Semantic Scholar](https://www.semanticscholar.org/), updated 2026-12-28.
+**434 papers** · **149** on weight-space programming itself · **206** with code. Publication dates are those of the first public version, usually arXiv v1. Citation counts are from [Semantic Scholar](https://www.semanticscholar.org/), updated 2026-12-28.
 
 ### 🔥 Most-cited weight-space programming papers
 
@@ -83,12 +83,12 @@ Entries are sorted newest first within each section. Every entry has been checke
 | &emsp;[Self-Editing Models](#self-editing-models) | 9 |
 | &emsp;[Replications, Critiques and Alternatives](#replications-critiques-and-alternatives) | 33 |
 | &emsp;[Security](#security) | 11 |
-| **[🧱 Foundations and Related Areas](#foundations-and-related-areas)** | **244** |
+| **[🧱 Foundations and Related Areas](#foundations-and-related-areas)** | **245** |
 | &emsp;[Model and Knowledge Editing](#model-and-knowledge-editing) | 55 |
 | &emsp;[Analyses of Weight Edits](#analyses-of-weight-edits) | 26 |
 | &emsp;[Task Vectors, Task Arithmetic and Model Merging](#task-vectors-task-arithmetic-and-model-merging) | 52 |
 | &emsp;[Weight-Space Learning](#weight-space-learning) | 44 |
-| &emsp;[Weight Generation](#weight-generation) | 39 |
+| &emsp;[Weight Generation](#weight-generation) | 40 |
 | &emsp;[Weight-Based Interpretability](#weight-based-interpretability) | 28 |
 | **[🧰 Resources](#resources)** | **40** |
 | &emsp;[Benchmarks, Datasets, Tools and Model Zoos](#benchmarks-datasets-tools-and-model-zoos) | 32 |
@@ -1486,7 +1486,7 @@ Entries are sorted newest first within each section. Every entry has been checke
 <p align="right"><a href="#contents">⬆ back to contents</a></p>
 
 <a id="weight-generation"></a>
-### Weight Generation (39)
+### Weight Generation (40)
 
 *Hypernetworks and generative models (diffusion, flow matching, autoregressive) that output network weights, including prompt-to-weights and text-to-LoRA.*
 
@@ -1549,6 +1549,10 @@ Entries are sorted newest first within each section. Every entry has been checke
 - **[Scaling Laws for Hypernetwork-Based Knowledge Injection in Large Language Models](https://arxiv.org/abs/2607.19604)** [![arXiv](https://img.shields.io/badge/arXiv-2607.19604-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2607.19604)<br>
   <sub>*Nischay Dhankhar et al.* · 2026-07-21 · 3 citations</sub><br>
   Scaling laws for hypernetworks that write knowledge into LoRA weights.
+
+- **[Program-as-Weights: A Programming Paradigm for Fuzzy Functions](https://arxiv.org/abs/2607.02512)** [![NeurIPS 2026](https://img.shields.io/badge/NeurIPS_2026-blue?style=flat-square)](https://arxiv.org/abs/2607.02512) [![Code](https://img.shields.io/github/stars/programasweights/programasweights-python?style=flat-square&logo=github&label=Code)](https://github.com/programasweights/programasweights-python)<br>
+  <sub>*Wentao Zhang et al.* · 2026-07-02 · 3 citations</sub><br>
+  Trains a neural compiler to generate LoRA adapters that edit a frozen interpreter’s weights from a natural-language function description.
 
 - **[Doc-to-LoRA: Learning to Instantly Internalize Contexts](https://arxiv.org/abs/2602.15902)** [![arXiv](https://img.shields.io/badge/arXiv-2602.15902-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2602.15902)<br>
   <sub>*Rujikorn Charakorn et al.* · 2026-02-13 · 98 citations</sub><br>
@@ -1967,4 +1971,4 @@ Contributions are welcome! The list is generated from [`papers.yaml`](papers.yam
 
 To the extent possible under law, the contributors have waived all copyright and related or neighboring rights to this work. See [LICENSE](LICENSE).
 
-<sub>433 papers. This file is generated from `papers.yaml` by `scripts/build_readme.py`; do not edit it by hand.</sub>
+<sub>434 papers. This file is generated from `papers.yaml` by `scripts/build_readme.py`; do not edit it by hand.</sub>
