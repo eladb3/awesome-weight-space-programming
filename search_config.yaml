@@ -3,7 +3,7 @@
 # abstract shows it fits the scope in README.md, never because of a keyword match.
 # Edit freely; phrases are matched against arXiv abstracts (abs:) and titles (ti:).
 
-arxiv_categories: [cs.LG, cs.CL, cs.AI, cs.CV, cs.NE, cs.RO, cs.IR, stat.ML]
+arxiv_categories: [cs.LG, cs.CL, cs.AI, cs.CV, cs.NE, cs.RO, cs.IR, cs.CR, stat.ML]
 
 lookback_days: 7
 
@@ -92,6 +92,8 @@ queries:
     - "zero-gradient repair"
     - "program their numerical coefficients"
     - "weight-space synthesis"
+    - '"LLM" AND "selective weight edits"'
+    - '"weight change" AND "amplify"'
 
 # Example arXiv API call (spaces as %20, quotes as %22, AND as +AND+):
 # https://export.arxiv.org/api/query?search_query=abs:%22model%20editing%22&sortBy=submittedDate&sortOrder=descending&max_results=100
