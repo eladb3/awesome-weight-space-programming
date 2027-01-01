@@ -94,6 +94,10 @@ queries:
     - "weight-space synthesis"
     - '"LLM" AND "selective weight edits"'
     - '"weight change" AND "amplify"'
+    - "weights-only"
+    - "zero-gradient"
+    - "neural network weights as text"
+    - "abliterated"
 
 # Example arXiv API call (spaces as %20, quotes as %22, AND as +AND+):
 # https://export.arxiv.org/api/query?search_query=abs:%22model%20editing%22&sortBy=submittedDate&sortOrder=descending&max_results=100

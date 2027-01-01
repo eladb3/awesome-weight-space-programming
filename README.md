@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://awesome.re"><img src="https://awesome.re/badge-flat2.svg" alt="Awesome" /></a>
-  <a href="#contents"><img src="https://img.shields.io/badge/papers-456-0B6E99?style=flat-square" alt="456 papers" /></a>
+  <a href="#contents"><img src="https://img.shields.io/badge/papers-467-0B6E99?style=flat-square" alt="467 papers" /></a>
   <a href="https://github.com/eladb3/awesome-weight-space-programming/commits/main"><img src="https://img.shields.io/github/last-commit/eladb3/awesome-weight-space-programming?style=flat-square&logo=github&label=updated" alt="Last update" /></a>
   <a href="https://github.com/eladb3/awesome-weight-space-programming/stargazers"><img src="https://img.shields.io/github/stars/eladb3/awesome-weight-space-programming?style=flat-square&logo=github" alt="GitHub stars" /></a>
   <a href="https://github.com/eladb3/awesome-weight-space-programming/actions/workflows/check.yml"><img src="https://img.shields.io/github/actions/workflow/status/eladb3/awesome-weight-space-programming/check.yml?branch=main&style=flat-square&label=check" alt="Check" /></a>
@@ -38,19 +38,19 @@ Entries are sorted newest first within each section. Every entry has been checke
 <a id="start-here"></a>
 ## 🚀 Start Here
 
-**456 papers** · **163** on weight-space programming itself · **224** with code. Publication dates are those of the first public version, usually arXiv v1. Citation counts are from [Semantic Scholar](https://www.semanticscholar.org/), updated 2026-12-31.
+**467 papers** · **166** on weight-space programming itself · **236** with code. Publication dates are those of the first public version, usually arXiv v1. Citation counts are from [Semantic Scholar](https://www.semanticscholar.org/), updated 2027-01-01.
 
 ### 🔥 Most-cited weight-space programming papers
 
 | Paper | Section | Published | Citations |
 |---|---|---|---:|
-| [Self-Adapting Language Models](https://arxiv.org/abs/2506.10943) | [Self-Editing Models](#self-editing-models) | 2025-06-12 | 141 |
+| [Self-Adapting Language Models](https://arxiv.org/abs/2506.10943) | [Self-Editing Models](#self-editing-models) | 2025-06-12 | 143 |
 | [Exploring Weight-Space Programming: Capabilities, Generalization, and Limitations](https://arxiv.org/abs/2611.09382) | [Editing and Repairing Models](#editing-and-repairing-models) | 2026-11-06 | 39 |
 | [Learning to Interpret Weight Differences in Language Models](https://arxiv.org/abs/2510.05092) | [Reading Weights](#reading-weights) | 2025-10-06 | 31 |
-| [Can an LLM Actually Reason and Program about Neural Network's Weights or is it just memorization on steroids? Exploring "Weight-Space Programming"](https://arxiv.org/abs/2611.08070) | [Replications, Critiques and Alternatives](#replications-critiques-and-alternatives) | 2026-11-05 | 26 |
+| [Can an LLM Actually Reason and Program about Neural Network's Weights or is it just memorization on steroids? Exploring "Weight-Space Programming"](https://arxiv.org/abs/2611.08070) | [Replications, Critiques and Alternatives](#replications-critiques-and-alternatives) | 2026-11-05 | 27 |
 | [Can LLMs Debug Robots by Editing Their Weights?](https://arxiv.org/abs/2611.09376) | [Editing and Repairing Models](#editing-and-repairing-models) | 2026-11-06 | 23 |
+| [WeightCode: Installing New Capabilities into Neural Networks via Weight-Space Programming](https://arxiv.org/abs/2611.25476) | [Adding Capabilities to Trained Models](#adding-capabilities-to-trained-models) | 2026-11-19 | 22 |
 | [Replicating and Extending Weight-Space Programming: Frontier LLMs Compile Programs into Weights and Read Input Layers](https://arxiv.org/abs/2611.21449) | [Replications, Critiques and Alternatives](#replications-critiques-and-alternatives) | 2026-11-16 | 22 |
-| [WeightCode: Installing New Capabilities into Neural Networks via Weight-Space Programming](https://arxiv.org/abs/2611.25476) | [Adding Capabilities to Trained Models](#adding-capabilities-to-trained-models) | 2026-11-19 | 21 |
 | [WeightLoop: Weight-Space Programming with Experimental Feedback](https://arxiv.org/abs/2611.07319) | [Editing and Repairing Models](#editing-and-repairing-models) | 2026-11-05 | 19 |
 | [Language Models Can Rewrite Their Own Weights](https://arxiv.org/abs/2611.21885) | [Self-Editing Models](#self-editing-models) | 2026-11-16 | 17 |
 | [Weight-space programming for auditing clinical decision networks](https://arxiv.org/abs/2611.05341) | [Reading Weights](#reading-weights) | 2026-11-03 | 17 |
@@ -59,37 +59,37 @@ Entries are sorted newest first within each section. Every entry has been checke
 
 | Paper | Section | Published | Citations |
 |---|---|---|---:|
+| [A Systematic Study into Weight-Space Programming](https://arxiv.org/abs/2612.48142) | [Replications, Critiques and Alternatives](#replications-critiques-and-alternatives) | 2026-12-30 | 0 |
+| [One Inference, Two Uses: When LLM-Based Bias Repair in Federated Learning Leaks Client Label Distributions](https://arxiv.org/abs/2612.47906) | [Security](#security) | 2026-12-30 | 0 |
 | [Weight-Space Programming as Compilation](https://arxiv.org/abs/2612.46094) | [Replications, Critiques and Alternatives](#replications-critiques-and-alternatives) | 2026-12-29 | 0 |
 | [V2W: Vision-Guided Precision Dexterous Manipulation via Weight-Space Programming](https://arxiv.org/abs/2612.46069) | [Writing Weights from Scratch](#writing-weights-from-scratch) | 2026-12-29 | 0 |
 | [Self-Editing of Small Open-Weight Language Models with Trial Forward Passes](https://arxiv.org/abs/2612.45929) | [Self-Editing Models](#self-editing-models) | 2026-12-29 | 0 |
 | [Evaluating Fluency and Knowledge Transfer in LLM Weight Editing](https://arxiv.org/abs/2612.45923) | [Editing and Repairing Models](#editing-and-repairing-models) | 2026-12-29 | 0 |
 | [Can Large Language Models Directly Construct Neural Robot Policies?](https://arxiv.org/abs/2612.45610) | [Writing Weights from Scratch](#writing-weights-from-scratch) | 2026-12-28 | 0 |
 | [Agentic Weight Programming: Gradient-Free Fine-Tuning that Learns New Tasks While Preserving Safety](https://arxiv.org/abs/2612.44735) | [Editing and Repairing Models](#editing-and-repairing-models) | 2026-12-28 | 0 |
-| [Forget as if Never Learned: LLM Unlearning by Agentic Weight Programming](https://arxiv.org/abs/2612.44693) | [Editing and Repairing Models](#editing-and-repairing-models) | 2026-12-28 | 0 |
+| [Forget as if Never Learned: LLM Unlearning by Agentic Weight Programming](https://arxiv.org/abs/2612.44693) | [Editing and Repairing Models](#editing-and-repairing-models) | 2026-12-28 | 1 |
 | [Weight-Space Programming for Super-Resolution under Unknown Imaging Degradations](https://arxiv.org/abs/2612.44284) | [Editing and Repairing Models](#editing-and-repairing-models) | 2026-12-28 | 0 |
-| [When Agents Can Rewrite Model Weights](https://arxiv.org/abs/2612.44245) | [Editing and Repairing Models](#editing-and-repairing-models) | 2026-12-28 | 0 |
-| [QwenQPU: A Large Language Model with an Internal Quantum Processing Unit](https://arxiv.org/abs/2612.44012) | [Adding Capabilities to Trained Models](#adding-capabilities-to-trained-models) | 2026-12-27 | 0 |
 
 <a id="contents"></a>
 ## 📚 Contents
 
 | Section | Papers |
 |---|---:|
-| **[🧠 Weight-Space Programming](#weight-space-programming)** | **163** |
-| &emsp;[Reading Weights](#reading-weights) | 12 |
+| **[🧠 Weight-Space Programming](#weight-space-programming)** | **166** |
+| &emsp;[Reading Weights](#reading-weights) | 13 |
 | &emsp;[Editing and Repairing Models](#editing-and-repairing-models) | 62 |
 | &emsp;[Adding Capabilities to Trained Models](#adding-capabilities-to-trained-models) | 6 |
 | &emsp;[Writing Weights from Scratch](#writing-weights-from-scratch) | 27 |
 | &emsp;[Self-Editing Models](#self-editing-models) | 10 |
-| &emsp;[Replications, Critiques and Alternatives](#replications-critiques-and-alternatives) | 35 |
-| &emsp;[Security](#security) | 11 |
-| **[🧱 Foundations and Related Areas](#foundations-and-related-areas)** | **253** |
-| &emsp;[Model and Knowledge Editing](#model-and-knowledge-editing) | 56 |
-| &emsp;[Analyses of Weight Edits](#analyses-of-weight-edits) | 27 |
-| &emsp;[Task Vectors, Task Arithmetic and Model Merging](#task-vectors-task-arithmetic-and-model-merging) | 57 |
-| &emsp;[Weight-Space Learning](#weight-space-learning) | 44 |
+| &emsp;[Replications, Critiques and Alternatives](#replications-critiques-and-alternatives) | 36 |
+| &emsp;[Security](#security) | 12 |
+| **[🧱 Foundations and Related Areas](#foundations-and-related-areas)** | **261** |
+| &emsp;[Model and Knowledge Editing](#model-and-knowledge-editing) | 58 |
+| &emsp;[Analyses of Weight Edits](#analyses-of-weight-edits) | 29 |
+| &emsp;[Task Vectors, Task Arithmetic and Model Merging](#task-vectors-task-arithmetic-and-model-merging) | 58 |
+| &emsp;[Weight-Space Learning](#weight-space-learning) | 45 |
 | &emsp;[Weight Generation](#weight-generation) | 41 |
-| &emsp;[Weight-Based Interpretability](#weight-based-interpretability) | 28 |
+| &emsp;[Weight-Based Interpretability](#weight-based-interpretability) | 30 |
 | **[🧰 Resources](#resources)** | **40** |
 | &emsp;[Benchmarks, Datasets, Tools and Model Zoos](#benchmarks-datasets-tools-and-model-zoos) | 32 |
 | &emsp;[Surveys and Position Papers](#surveys-and-position-papers) | 8 |
@@ -100,9 +100,13 @@ Entries are sorted newest first within each section. Every entry has been checke
 > Language models and agents that read, edit, or write the weights of other networks (or their own) directly, guided by a goal in natural language rather than by gradient descent.
 
 <a id="reading-weights"></a>
-### Reading Weights (12)
+### Reading Weights (13)
 
 *Models that inspect another network's weights or weight diffs and say what the network does.*
+
+- **[Just Look at the Weights: Auditing LoRA Adapters Without Running the Model](https://arxiv.org/abs/2612.41691)** [![arXiv](https://img.shields.io/badge/arXiv-2612.41691-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.41691) [![Code](https://img.shields.io/badge/Code-available-success?style=flat-square)](https://osf.io/e74jn/)<br>
+  <sub>*Yosef Sokol* · 2026-12-25 · 0 citations</sub><br>
+  Gives an LLM auditor only the words that a LoRA update promotes most, and shows this often reveals a hidden behaviour's subject but less reliably its direction.
 
 - **[An Autonomous Discovery Agent for Detecting Text-to-Image Entity Hallucination in Weight Space](https://arxiv.org/abs/2612.43164)** [![arXiv](https://img.shields.io/badge/arXiv-2612.43164-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.43164)<br>
   <sub>*Zixuan Qin et al.* · 2026-12-23 · 0 citations</sub><br>
@@ -168,7 +172,7 @@ Entries are sorted newest first within each section. Every entry has been checke
   Puts a harm-control penalty into an agent's gradient-free weight edits, so a model learns a new task where ordinary LoRA fine-tuning often erodes its safety.
 
 - **[Forget as if Never Learned: LLM Unlearning by Agentic Weight Programming](https://arxiv.org/abs/2612.44693)** [![arXiv](https://img.shields.io/badge/arXiv-2612.44693-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.44693)<br>
-  <sub>*Peng Zhang et al.* · 2026-12-28 · 0 citations</sub><br>
+  <sub>*Peng Zhang et al.* · 2026-12-28 · 1 citation</sub><br>
   Gives an agent a per-fact stopping target for unlearning, and its hand-coded weight edits track a retrained model fact by fact more closely than trained unlearning methods.
 
 - **[Weight-Space Programming for Super-Resolution under Unknown Imaging Degradations](https://arxiv.org/abs/2612.44284)** [![arXiv](https://img.shields.io/badge/arXiv-2612.44284-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.44284) [![Code](https://img.shields.io/github/stars/lizhuangzi/WSPSR?style=flat-square&logo=github&label=Code)](https://github.com/lizhuangzi/WSPSR)<br>
@@ -196,7 +200,7 @@ Entries are sorted newest first within each section. Every entry has been checke
   Separates finding the right weights from deciding how hard to change them: agents reliably locate a planted association but usually misjudge the edit when only part of it should be forgotten.
 
 - **[ModelRx: A Structured and Auditable Weight-Space Programming Framework for LLM Repair](https://arxiv.org/abs/2612.32829)** [![arXiv](https://img.shields.io/badge/arXiv-2612.32829-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.32829)<br>
-  <sub>*Erenkai Zhu et al.* · 2026-12-20 · 0 citations</sub><br>
+  <sub>*Erenkai Zhu et al.* · 2026-12-20 · 1 citation</sub><br>
   Turns ad-hoc agent repairs into an audited procedure: check that an edit is needed, compile the fix into a few self-gated MLP neurons, and release it only if capability floors hold, tested on models up to 31B.
 
 - **[Weight-Space Model Pruning](https://arxiv.org/abs/2612.32566)** [![arXiv](https://img.shields.io/badge/arXiv-2612.32566-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.32566)<br>
@@ -328,7 +332,7 @@ Entries are sorted newest first within each section. Every entry has been checke
   Combines LLM weight-space programming with SAE-guided analysis to remove an infrared-safety violation from a particle-physics foundation model by direct weight edits.
 
 - **[Weight-Space Programming Writes In-Context Learning and Matches Fine-Tuning in Language Models](https://arxiv.org/abs/2611.26841)** [![arXiv](https://img.shields.io/badge/arXiv-2611.26841-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.26841) [![Code](https://img.shields.io/github/stars/y3nk0/weight-space-programming-study?style=flat-square&logo=github&label=Code)](https://github.com/y3nk0/weight-space-programming-study)<br>
-  <sub>*Konstantinos Skianis and Aristidis Likas* · 2026-11-19 · 12 citations</sub><br>
+  <sub>*Konstantinos Skianis and Aristidis Likas* · 2026-11-19 · 13 citations</sub><br>
   Frontier editors turn in-context examples into MLP weight edits so a weaker LM performs the task with an empty prompt, matching ICL and LoRA fine-tuning.
 
 - **[Training Vision Models for LLM-Driven Weight-Space Programming](https://arxiv.org/abs/2611.26408)** [![arXiv](https://img.shields.io/badge/arXiv-2611.26408-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.26408)<br>
@@ -435,7 +439,7 @@ Entries are sorted newest first within each section. Every entry has been checke
   An agent installs new capabilities, including exact long multiplication, by adding hand-written gated heads and neurons to a pretrained LLM while leaving its other outputs exactly unchanged.
 
 - **[WeightCode: Installing New Capabilities into Neural Networks via Weight-Space Programming](https://arxiv.org/abs/2611.25476)** [![arXiv](https://img.shields.io/badge/arXiv-2611.25476-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.25476) [![Code](https://img.shields.io/github/stars/Gen-Verse/WeightCode?style=flat-square&logo=github&label=Code)](https://github.com/Gen-Verse/WeightCode)<br>
-  <sub>*Bo Li et al.* · 2026-11-19 · 21 citations</sub><br>
+  <sub>*Bo Li et al.* · 2026-11-19 · 22 citations</sub><br>
   A frozen LM writes executable weight programs that install new capabilities into trained vision and navigation networks, outperforming fine-tuning baselines.
 
 <p align="right"><a href="#contents">⬆ back to contents</a></p>
@@ -502,7 +506,7 @@ Entries are sorted newest first within each section. Every entry has been checke
   Pairs LLM-written MLP, CNN, RNN and GNN weights with float32-exact proofs (enumeration, SMT, induction), turning hand-written networks into certified programs and pinpointing where each one stops being exact.
 
 - **[Weight-Space Programming Doesn't Need Transformers](https://arxiv.org/abs/2611.22055)** [![arXiv](https://img.shields.io/badge/arXiv-2611.22055-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.22055) [![Code](https://img.shields.io/github/stars/effl-lab/Weight-Space-Programming?style=flat-square&logo=github&label=Code)](https://github.com/effl-lab/Weight-Space-Programming)<br>
-  <sub>*Hyunjong Ok and Jaeho Lee* · 2026-11-17 · 12 citations</sub><br>
+  <sub>*Hyunjong Ok and Jaeho Lee* · 2026-11-17 · 13 citations</sub><br>
   Lets LLMs that write weights by hand also choose the architecture, and finds they need not keep the transformer.
 
 - **[Weight-Space Programming for Materials Science](https://arxiv.org/abs/2611.22013)** [![arXiv](https://img.shields.io/badge/arXiv-2611.22013-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.22013) [![Code](https://img.shields.io/github/stars/sheikhahnaf/weightspace-programming-for-material-science?style=flat-square&logo=github&label=Code)](https://github.com/sheikhahnaf/weightspace-programming-for-material-science)<br>
@@ -518,7 +522,7 @@ Entries are sorted newest first within each section. Every entry has been checke
   Has an LLM write every weight of a feed-forward network from a small dataset shown in full, so the LLM must do the statistical inference itself.
 
 - **[Interpretable weight-space programming builds transparent transformers and brain encoding models](https://arxiv.org/abs/2611.18114)** [![arXiv](https://img.shields.io/badge/arXiv-2611.18114-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.18114) [![Code](https://img.shields.io/github/stars/csinva/weight-space-programming-autoresearch?style=flat-square&logo=github&label=Code)](https://github.com/csinva/weight-space-programming-autoresearch)<br>
-  <sub>*Yash Mehta et al.* · 2026-11-13 · 14 citations</sub><br>
+  <sub>*Yash Mehta et al.* · 2026-11-13 · 15 citations</sub><br>
   An LLM agent programs the weights of transparent transformers and brain-encoding models so their computations stay human-readable.
 
 - **[Compiling Known Rules into Compact Neural Agents: Weight-Space Programming on Unseen Games](https://arxiv.org/abs/2611.16981)** [![arXiv](https://img.shields.io/badge/arXiv-2611.16981-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.16981) [![Code](https://img.shields.io/github/stars/JensLehmann/weight-space-programming-games?style=flat-square&logo=github&label=Code)](https://github.com/JensLehmann/weight-space-programming-games)<br>
@@ -565,7 +569,7 @@ Entries are sorted newest first within each section. Every entry has been checke
   Finds that 4B and 9B models become noticeably better at editing themselves when they can test a candidate weight program with real forward passes before committing to it.
 
 - **[$R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver](https://arxiv.org/abs/2612.35479)** [![arXiv](https://img.shields.io/badge/arXiv-2612.35479-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.35479)<br>
-  <sub>*Shenxi Wu et al.* · 2026-12-21 · 0 citations</sub><br>
+  <sub>*Shenxi Wu et al.* · 2026-12-21 · 1 citation</sub><br>
   Turns weight editing on the editor: a 27B model that is good at repairing a solver's weights rewrites its own to breed a better editor, and the gains carry over to unseen tasks.
 
 - **[CLOVER: Verifying Recursive Self-Improvement in Open-Ended Question Answering](https://arxiv.org/abs/2612.21750)** [![arXiv](https://img.shields.io/badge/arXiv-2612.21750-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.21750)<br>
@@ -597,15 +601,19 @@ Entries are sorted newest first within each section. Every entry has been checke
   Lets an LLM choose its own self-edit strategy and hyperparameters, deciding from task feedback how its weights should be updated.
 
 - **[Self-Adapting Language Models](https://arxiv.org/abs/2506.10943)** [![NeurIPS 2025](https://img.shields.io/badge/NeurIPS_2025-blue?style=flat-square)](https://arxiv.org/abs/2506.10943) [![Code](https://img.shields.io/badge/Code-available-success?style=flat-square)](https://github.com/Continual-Intelligence)<br>
-  <sub>*Adam Zweiger et al.* · 2025-06-12 · 141 citations</sub><br>
+  <sub>*Adam Zweiger et al.* · 2025-06-12 · 143 citations</sub><br>
   An LLM generates its own self-edits (fine-tuning data and update directives) that become persistent weight updates, trained with RL (SEAL).
 
 <p align="right"><a href="#contents">⬆ back to contents</a></p>
 
 <a id="replications-critiques-and-alternatives"></a>
-### Replications, Critiques and Alternatives (35)
+### Replications, Critiques and Alternatives (36)
 
 *Independent replications, tests of what the reading and writing really rely on, and non-LLM alternatives to the same edits.*
+
+- **[A Systematic Study into Weight-Space Programming](https://arxiv.org/abs/2612.48142)** [![arXiv](https://img.shields.io/badge/arXiv-2612.48142-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.48142) [![Code](https://img.shields.io/github/stars/Jiawen-Dai/Weight-Space-Study?style=flat-square&logo=github&label=Code)](https://github.com/Jiawen-Dai/Weight-Space-Study)<br>
+  <sub>*Jiawen Dai and Yue Song* · 2026-12-30 · 0 citations</sub><br>
+  Varies an LLM's access to tools, examples and feedback, and finds it can read a CNN's classes from weights alone, while its best written programs lean on fitting to data and still trail backpropagation.
 
 - **[Weight-Space Programming as Compilation](https://arxiv.org/abs/2612.46094)** [![arXiv](https://img.shields.io/badge/arXiv-2612.46094-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.46094) [![Code](https://img.shields.io/github/stars/ahmedehabb/wsp-compiler?style=flat-square&logo=github&label=Code)](https://github.com/ahmedehabb/wsp-compiler)<br>
   <sub>*Ahmed Bahloul* · 2026-12-29 · 0 citations</sub><br>
@@ -640,7 +648,7 @@ Entries are sorted newest first within each section. Every entry has been checke
   Rules out dataset memorisation by testing LLM-written tabular networks on data recorded after the model's cutoff, finding that feature names still help but that simpler LLM-to-model pipelines do just as well.
 
 - **[Can Weight-Space Programming Replace GRPO for LLM Post-Training?](https://arxiv.org/abs/2612.25872)** [![arXiv](https://img.shields.io/badge/arXiv-2612.25872-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.25872)<br>
-  <sub>*Kuiye Ding et al.* · 2026-12-16 · 2 citations</sub><br>
+  <sub>*Kuiye Ding et al.* · 2026-12-16 · 3 citations</sub><br>
   A matched comparison with GRPO traces most agent-made reasoning gains to rescaling one or two end-of-turn or answer-tag embeddings, a format repair that constrained decoding matches without touching weights.
 
 - **[Beyond Loop Escape: Recurrent Horizon Truncation and the Limits of Feature Hijacking in LLM Weight-Space Editing](https://arxiv.org/abs/2612.19633)** [![arXiv](https://img.shields.io/badge/arXiv-2612.19633-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.19633) [![Code](https://img.shields.io/github/stars/skethz/beyond-loop-escape?style=flat-square&logo=github&label=Code)](https://github.com/skethz/beyond-loop-escape)<br>
@@ -659,7 +667,7 @@ Entries are sorted newest first within each section. Every entry has been checke
   <sub>*Mahd Hindi et al.* · 2026-12-03 · 1 citation</sub><br>
   Puts LLM weight-writing on real medical images against fair baselines and finds that its gain comes from picking edge texture as the cue, which a fixed no-LLM filter bank matches or beats.
 
-- **[How Much of a Weight-Space Edit's Gain Does an Inference Configuration Recover? A Preregistered Check on Qwen3.5-0.8B](https://arxiv.org/abs/2612.05890)** [![arXiv](https://img.shields.io/badge/arXiv-2612.05890-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.05890)<br>
+- **[How Much of a Weight-Space Edit's Gain Does an Inference Configuration Recover? A Preregistered Check on Qwen3.5-0.8B](https://arxiv.org/abs/2612.05890)** [![arXiv](https://img.shields.io/badge/arXiv-2612.05890-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.05890) [![Code](https://img.shields.io/badge/Code-available-success?style=flat-square)](https://osf.io/3r9vq)<br>
   <sub>*Theodore O. Cochran* · 2026-12-03 · 1 citation</sub><br>
   Preregistered re-test of the headline Qwen3.5-0.8B MATH-500 weight edit, finding that simply switching thinking off recovers most of the gap, so the edit's benefit is confined to the thinking-mode configuration.
 
@@ -680,7 +688,7 @@ Entries are sorted newest first within each section. Every entry has been checke
   Audits the headline MATH-500 weight edit with a beyond-reach test against decoding-only fixes and concludes that it mostly releases ability the model already had, since turning off thinking recovers most of the gain.
 
 - **[Do We Really Need an LLM for Weight-Space Programming? A Unified Forward-Only Optimization Framework and Its Capability Boundaries](https://arxiv.org/abs/2611.34612)** [![arXiv](https://img.shields.io/badge/arXiv-2611.34612-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.34612)<br>
-  <sub>*Lin Yao* · 2026-11-25 · 9 citations</sub><br>
+  <sub>*Lin Yao* · 2026-11-25 · 11 citations</sub><br>
   Argues that many LLM-driven weight edits can be reproduced by a deterministic probe-localize-edit-verify pipeline with no LLM in the loop, and maps where such forward-only edits stop working.
 
 - **[A Bias in Disguise: Tiny Gradient Edits Stop a Small Language Model's Thinking Loops and Complement a Frontier Model's Weight Edit](https://arxiv.org/abs/2611.33133)** [![arXiv](https://img.shields.io/badge/arXiv-2611.33133-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.33133)<br>
@@ -700,7 +708,7 @@ Entries are sorted newest first within each section. Every entry has been checke
   Tests a weight-editing agent on vision models with known deployment faults and finds a post-hoc script matches it on familiar faults while the agent wins on unfamiliar ones.
 
 - **[A CPU Inside an LLM: Zero-Gradient Compilation of Exact Circuits into Pretrained Weights](https://arxiv.org/abs/2611.26450)** [![arXiv](https://img.shields.io/badge/arXiv-2611.26450-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.26450)<br>
-  <sub>*Tanmay Sah* · 2026-11-19 · 3 citations</sub><br>
+  <sub>*Tanmay Sah* · 2026-11-19 · 4 citations</sub><br>
   A closed-form compiler, with no LLM in the loop, that grafts exact arithmetic and Boolean circuits into pretrained LM weights, a hand-derived counterpart to agent-written capabilities.
 
 - **[Can an LLM Repair a Language Model in Weight Space Without Gradient Training?](https://arxiv.org/abs/2611.25613)** [![arXiv](https://img.shields.io/badge/arXiv-2611.25613-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.25613)<br>
@@ -736,7 +744,7 @@ Entries are sorted newest first within each section. Every entry has been checke
   Uses counterfactual networks that keep familiar input layers but change behaviour to show frontier LLM weight readers confidently misidentify them, and maps where direct repair still works.
 
 - **[Can an LLM Actually Reason and Program about Neural Network's Weights or is it just memorization on steroids? Exploring "Weight-Space Programming"](https://arxiv.org/abs/2611.08070)** [![arXiv](https://img.shields.io/badge/arXiv-2611.08070-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.08070)<br>
-  <sub>*Nazmus Sakib Ahmed* · 2026-11-05 · 26 citations</sub><br>
+  <sub>*Nazmus Sakib Ahmed* · 2026-11-05 · 27 citations</sub><br>
   Probes whether an LLM reading raw CNN weights is reasoning about the weights or relying on local arithmetic plus memorized dataset priors.
 
 - **[Computation, not weight access: large language models as auditors of clinical prediction networks](https://arxiv.org/abs/2611.07847)** [![arXiv](https://img.shields.io/badge/arXiv-2611.07847-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.07847) [![Code](https://img.shields.io/github/stars/Chth1z/llm-clinical-network-audit?style=flat-square&logo=github&label=Code)](https://github.com/Chth1z/llm-clinical-network-audit)<br>
@@ -750,9 +758,13 @@ Entries are sorted newest first within each section. Every entry has been checke
 <p align="right"><a href="#contents">⬆ back to contents</a></p>
 
 <a id="security"></a>
-### Security (11)
+### Security (12)
 
 *Using weight-space programming to implant backdoors, and the risks this creates.*
+
+- **[One Inference, Two Uses: When LLM-Based Bias Repair in Federated Learning Leaks Client Label Distributions](https://arxiv.org/abs/2612.47906)** [![arXiv](https://img.shields.io/badge/arXiv-2612.47906-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.47906)<br>
+  <sub>*Zhuotao Lian et al.* · 2026-12-30 · 0 citations</sub><br>
+  Shows that an LLM reading a federated client's output-layer weights as text can infer that client's private label distribution, while the same reading repairs the global model only slightly.
 
 - **[Defeating the Backdoor-Defense Playbook: Can an LLM Weave an Unremovable Weight-Space Backdoor?](https://arxiv.org/abs/2612.37432)** [![arXiv](https://img.shields.io/badge/arXiv-2612.37432-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.37432)<br>
   <sub>*Mohaiminul Al Nahian and Adnan Siraj Rakin* · 2026-12-22 · 0 citations</sub><br>
@@ -806,9 +818,17 @@ Entries are sorted newest first within each section. Every entry has been checke
 > Older lines of work that treat weights as objects to compute, compose, learn from, or read, and that weight-space programming builds on.
 
 <a id="model-and-knowledge-editing"></a>
-### Model and Knowledge Editing (56)
+### Model and Knowledge Editing (58)
 
 *Methods that change specific facts or behaviours by computing or learning a targeted weight update.*
+
+- **[LoopEdit: Breaking Reasoning Loop Attractors via Single-Token Weight Editing](https://arxiv.org/abs/2612.48787)** [![arXiv](https://img.shields.io/badge/arXiv-2612.48787-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.48787)<br>
+  <sub>*Qihong Lin et al.* · 2026-12-30 · 0 citations</sub><br>
+  Treats repetition loops as a defect stored in the weights and removes them with an edit aimed only at the copied token at loop onset, keeping the rest of the output distribution anchored.
+
+- **[Transferless Transfer Learning: Zero-Gradient Cross-Architecture Skill Compilation in Weight Space](https://arxiv.org/abs/2612.47920)** [![arXiv](https://img.shields.io/badge/arXiv-2612.47920-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.47920) [![Code](https://img.shields.io/github/stars/musaddiq-rafi/transferless-transfer-learning?style=flat-square&logo=github&label=Code)](https://github.com/musaddiq-rafi/transferless-transfer-learning)<br>
+  <sub>*Abdullah Al Musaddiq and S. M. Mahbub Uddin Ahmed* · 2026-12-30 · 0 citations</sub><br>
+  Moves a classifier from one model into the weights of a differently built one by overwriting nearly silent MLP units with a gated circuit computed in closed form, no gradients needed.
 
 - **[Behavioral Control and Capability Transfer with Closed-Form Weight Edits in Language Models](https://arxiv.org/abs/2612.45750)** [![arXiv](https://img.shields.io/badge/arXiv-2612.45750-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.45750)<br>
   <sub>*Zhiyuan Ma* · 2026-12-29 · 0 citations</sub><br>
@@ -903,7 +923,7 @@ Entries are sorted newest first within each section. Every entry has been checke
   Projects edits onto low-curvature directions of a capability-preserving loss, unifying null-space editors as a second-order method (CrispEdit).
 
 - **[MoEEdit: Efficient and Routing-Stable Knowledge Editing for Mixture-of-Experts LLMs](https://arxiv.org/abs/2602.10965)** [![arXiv](https://img.shields.io/badge/arXiv-2602.10965-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2602.10965) [![Code](https://img.shields.io/github/stars/Terence-Gu/MoEEdit?style=flat-square&logo=github&label=Code)](https://github.com/Terence-Gu/MoEEdit)<br>
-  <sub>*Yupu Gu et al.* · 2026-02-11 · 6 citations</sub><br>
+  <sub>*Yupu Gu et al.* · 2026-02-11 · 7 citations</sub><br>
   A parameter-modifying editor for mixture-of-experts LLMs that keeps router inputs unchanged, so edits do not disturb routing (MoEEdit).
 
 - **[Steer2Edit: From Activation Steering to Component-Level Editing](https://arxiv.org/abs/2602.09870)** [![NeurIPS 2026](https://img.shields.io/badge/NeurIPS_2026-blue?style=flat-square)](https://arxiv.org/abs/2602.09870) [![Code](https://img.shields.io/github/stars/Trustworthy-ML-Lab/Steer2Edit?style=flat-square&logo=github&label=Code)](https://github.com/Trustworthy-ML-Lab/Steer2Edit)<br>
@@ -939,11 +959,11 @@ Entries are sorted newest first within each section. Every entry has been checke
   Shows that localized fine-tuning with a breadth-first, mini-batch schedule rivals locate-then-edit methods, resetting the baselines for weight editing.
 
 - **[PropMEND: Hypernetworks for Knowledge Propagation in LLMs](https://arxiv.org/abs/2506.08920)** [![arXiv](https://img.shields.io/badge/arXiv-2506.08920-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2506.08920) [![Code](https://img.shields.io/github/stars/leo-liuzy/propmend?style=flat-square&logo=github&label=Code)](https://github.com/leo-liuzy/propmend)<br>
-  <sub>*Zeyu Leo Liu et al.* · 2025-06-10 · 2 citations</sub><br>
+  <sub>*Zeyu Leo Liu et al.* · 2025-06-10 · 3 citations</sub><br>
   Meta-trains a MEND-style hypernetwork so that weight edits propagate to multi-hop consequences of the edited fact (PropMEND).
 
 - **[MEMOIR: Lifelong Model Editing with Minimal Overwrite and Informed Retention for LLMs](https://arxiv.org/abs/2506.07899)** [![NeurIPS 2025](https://img.shields.io/badge/NeurIPS_2025-blue?style=flat-square)](https://arxiv.org/abs/2506.07899) [![Code](https://img.shields.io/github/stars/qym7/MEMOIR?style=flat-square&logo=github&label=Code)](https://github.com/qym7/MEMOIR)<br>
-  <sub>*Ke Wang et al.* · 2025-06-09 · 20 citations</sub><br>
+  <sub>*Ke Wang et al.* · 2025-06-09 · 21 citations</sub><br>
   Lifelong editing in a residual memory module where each edit touches a sparse, sample-specific mask of parameters (MEMOIR).
 
 - **[Efficient Knowledge Editing via Minimal Precomputation](https://arxiv.org/abs/2506.04226)** [![ACL 2025](https://img.shields.io/badge/ACL_2025-blue?style=flat-square)](https://arxiv.org/abs/2506.04226) [![Code](https://img.shields.io/github/stars/scalable-model-editing/efficient-model-editing?style=flat-square&logo=github&label=Code)](https://github.com/scalable-model-editing/efficient-model-editing)<br>
@@ -959,15 +979,15 @@ Entries are sorted newest first within each section. Every entry has been checke
   Extends locate-then-edit to long-form, multi-token knowledge by editing weights autoregressively chunk by chunk (AnyEdit).
 
 - **[AlphaEdit: Null-Space Constrained Knowledge Editing for Language Models](https://arxiv.org/abs/2410.02355)** [![ICLR 2025](https://img.shields.io/badge/ICLR_2025-blue?style=flat-square)](https://arxiv.org/abs/2410.02355) [![Code](https://img.shields.io/github/stars/jianghoucheng/AlphaEdit?style=flat-square&logo=github&label=Code)](https://github.com/jianghoucheng/AlphaEdit)<br>
-  <sub>*Junfeng Fang et al.* · 2024-10-03 · 422 citations</sub><br>
+  <sub>*Junfeng Fang et al.* · 2024-10-03 · 428 citations</sub><br>
   Projects each locate-then-edit weight update onto the null space of preserved knowledge, which greatly reduces damage from sequential edits (AlphaEdit).
 
 - **[WISE: Rethinking the Knowledge Memory for Lifelong Model Editing of Large Language Models](https://arxiv.org/abs/2405.14768)** [![NeurIPS 2024](https://img.shields.io/badge/NeurIPS_2024-blue?style=flat-square)](https://arxiv.org/abs/2405.14768) [![Code](https://img.shields.io/github/stars/zjunlp/EasyEdit?style=flat-square&logo=github&label=Code)](https://github.com/zjunlp/EasyEdit)<br>
-  <sub>*Peng Wang et al.* · 2024-05-23 · 166 citations</sub><br>
+  <sub>*Peng Wang et al.* · 2024-05-23 · 169 citations</sub><br>
   Routes lifelong edits into a side copy of an FFN weight matrix, sharded across subspaces and merged, to balance reliability and locality (WISE).
 
 - **[Locating and Editing Factual Associations in Mamba](https://arxiv.org/abs/2404.03646)** [![COLM 2024](https://img.shields.io/badge/COLM_2024-blue?style=flat-square)](https://arxiv.org/abs/2404.03646) [![Code](https://img.shields.io/github/stars/arnab-api/romba?style=flat-square&logo=github&label=Code)](https://github.com/arnab-api/romba)<br>
-  <sub>*Arnab Sen Sharma et al.* · 2024-04-04 · 62 citations</sub><br>
+  <sub>*Arnab Sen Sharma et al.* · 2024-04-04 · 63 citations</sub><br>
   Shows that ROME-style rank-one weight edits transfer to the Mamba state-space architecture.
 
 - **[A Unified Framework for Model Editing](https://arxiv.org/abs/2403.14236)** [![Findings of EMNLP 2024](https://img.shields.io/badge/Findings_of_EMNLP_2024-blue?style=flat-square)](https://arxiv.org/abs/2403.14236) [![Code](https://img.shields.io/github/stars/scalable-model-editing/unified-model-editing?style=flat-square&logo=github&label=Code)](https://github.com/scalable-model-editing/unified-model-editing)<br>
@@ -999,15 +1019,15 @@ Entries are sorted newest first within each section. Every entry has been checke
   Edits implicit assumptions of text-to-image diffusion models with a closed-form update to cross-attention projection weights (TIME).
 
 - **[Transformer-Patcher: One Mistake worth One Neuron](https://arxiv.org/abs/2301.09785)** [![ICLR 2023](https://img.shields.io/badge/ICLR_2023-blue?style=flat-square)](https://arxiv.org/abs/2301.09785) [![Code](https://img.shields.io/github/stars/ZeroYuHuang/Transformer-Patcher?style=flat-square&logo=github&label=Code)](https://github.com/ZeroYuHuang/Transformer-Patcher)<br>
-  <sub>*Zeyu Huang et al.* · 2023-01-24 · 289 citations</sub><br>
+  <sub>*Zeyu Huang et al.* · 2023-01-24 · 291 citations</sub><br>
   Fixes each mistake by writing one new neuron into the last FFN layer, an edit that adds weights rather than changing existing ones.
 
 - **[Mass-Editing Memory in a Transformer](https://arxiv.org/abs/2210.07229)** [![ICLR 2023](https://img.shields.io/badge/ICLR_2023-blue?style=flat-square)](https://arxiv.org/abs/2210.07229) [![Code](https://img.shields.io/github/stars/kmeng01/memit?style=flat-square&logo=github&label=Code)](https://github.com/kmeng01/memit)<br>
-  <sub>*Kevin Meng et al.* · 2022-10-13 · 1,553 citations</sub><br>
+  <sub>*Kevin Meng et al.* · 2022-10-13 · 1,563 citations</sub><br>
   Extends ROME to thousands of simultaneous edits by spreading a least-squares weight update across several MLP layers (MEMIT).
 
 - **[Locating and Editing Factual Associations in GPT](https://arxiv.org/abs/2202.05262)** [![NeurIPS 2022](https://img.shields.io/badge/NeurIPS_2022-blue?style=flat-square)](https://arxiv.org/abs/2202.05262) [![Code](https://img.shields.io/github/stars/kmeng01/rome?style=flat-square&logo=github&label=Code)](https://github.com/kmeng01/rome)<br>
-  <sub>*Kevin Meng et al.* · 2022-02-10 · 4,240 citations</sub><br>
+  <sub>*Kevin Meng et al.* · 2022-02-10 · 4,260 citations</sub><br>
   Locates factual recall in mid-layer MLPs and rewrites a single fact with a closed-form rank-one weight update (ROME), the template for most later locate-then-edit methods.
 
 - **[Editing a classifier by rewriting its prediction rules](https://arxiv.org/abs/2112.01008)** [![NeurIPS 2021](https://img.shields.io/badge/NeurIPS_2021-blue?style=flat-square)](https://arxiv.org/abs/2112.01008) [![Code](https://img.shields.io/github/stars/MadryLab/EditingClassifiers?style=flat-square&logo=github&label=Code)](https://github.com/MadryLab/EditingClassifiers)<br>
@@ -1019,7 +1039,7 @@ Entries are sorted newest first within each section. Every entry has been checke
   Trains small hypernetworks that map a fine-tuning gradient to a low-rank weight edit, making single-fact edits fast on large models (MEND).
 
 - **[Knowledge Neurons in Pretrained Transformers](https://arxiv.org/abs/2104.08696)** [![ACL 2022](https://img.shields.io/badge/ACL_2022-blue?style=flat-square)](https://arxiv.org/abs/2104.08696) [![Code](https://img.shields.io/github/stars/Hunter-DDM/knowledge-neurons?style=flat-square&logo=github&label=Code)](https://github.com/Hunter-DDM/knowledge-neurons)<br>
-  <sub>*Damai Dai et al.* · 2021-04-18 · 856 citations</sub><br>
+  <sub>*Damai Dai et al.* · 2021-04-18 · 859 citations</sub><br>
   Attributes facts to individual FFN neurons and shows that directly modifying those neurons' weights updates or erases the fact.
 
 - **[Editing Factual Knowledge in Language Models](https://arxiv.org/abs/2104.08164)** [![EMNLP 2021](https://img.shields.io/badge/EMNLP_2021-blue?style=flat-square)](https://arxiv.org/abs/2104.08164) [![Code](https://img.shields.io/github/stars/nicola-decao/KnowledgeEditor?style=flat-square&logo=github&label=Code)](https://github.com/nicola-decao/KnowledgeEditor)<br>
@@ -1037,9 +1057,17 @@ Entries are sorted newest first within each section. Every entry has been checke
 <p align="right"><a href="#contents">⬆ back to contents</a></p>
 
 <a id="analyses-of-weight-edits"></a>
-### Analyses of Weight Edits (27)
+### Analyses of Weight Edits (29)
 
 *Work on what weight edits look like and how they fail, including rank-one structure, locality, side effects, and collapse under many edits.*
+
+- **[Locating is not repairing: A pre-registered test of targeted low-rank edits in small language models answering medical examination questions](https://arxiv.org/abs/2612.49036)** [![arXiv](https://img.shields.io/badge/arXiv-2612.49036-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.49036)<br>
+  <sub>*Anthonio Oladimeji Gabriel et al.* · 2026-12-30 · 0 citations</sub><br>
+  Pre-registered test of locate-then-edit against the same edit at random layers, finding no held-out gain from localization, a useful control for any claim that finding a circuit tells you where to repair it.
+
+- **[Updated Facts Answer the Wrong Questions: Knowledge Editing Across Text and Speech](https://arxiv.org/abs/2612.47343)** [![arXiv](https://img.shields.io/badge/arXiv-2612.47343-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.47343)<br>
+  <sub>*Xiutian Zhao et al.* · 2026-12-29 · 0 citations</sub><br>
+  Shows that facts written into speech language models through text or audio do not carry over reliably to the other modality, and often attach to the relation rather than the edited subject.
 
 - **[How Programmable Is a Neural Network? A Theory of Sparse Weight Editing](https://arxiv.org/abs/2612.41978)** [![arXiv](https://img.shields.io/badge/arXiv-2612.41978-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.41978)<br>
   <sub>*Zixi Wang and Houru Jiang* · 2026-12-25 · 0 citations</sub><br>
@@ -1082,7 +1110,7 @@ Entries are sorted newest first within each section. Every entry has been checke
   Argues from dimensional collapse that localized weight edits cause global interference, with evidence that retrieval beats parameter editors in realistic tests.
 
 - **[The Labyrinth and the Thread: Rethinking Regularizations in Sequential Knowledge Editing for Large Language Models](https://arxiv.org/abs/2605.26670)** [![ICML 2026](https://img.shields.io/badge/ICML_2026-blue?style=flat-square)](https://arxiv.org/abs/2605.26670) [![Code](https://img.shields.io/github/stars/Wangzzzzzzzz/OTE-SE-Alignment?style=flat-square&logo=github&label=Code)](https://github.com/Wangzzzzzzzz/OTE-SE-Alignment)<br>
-  <sub>*Zheng Wang et al.* · 2026-05-26 · 3 citations</sub><br>
+  <sub>*Zheng Wang et al.* · 2026-05-26 · 4 citations</sub><br>
   Proves that sequential and one-shot editing coincide when accumulated constraints are kept, making many null-space regularizers unnecessary.
 
 - **[More Edits, More Stable: Understanding the Lifelong Normalization in Sequential Model Editing](https://arxiv.org/abs/2605.11836)** [![ICML 2026](https://img.shields.io/badge/ICML_2026-blue?style=flat-square)](https://arxiv.org/abs/2605.11836) [![Code](https://img.shields.io/github/stars/MINE-USTC/StableEdit?style=flat-square&logo=github&label=Code)](https://github.com/MINE-USTC/StableEdit)<br>
@@ -1110,7 +1138,7 @@ Entries are sorted newest first within each section. Every entry has been checke
   Large-scale study showing that AlphaEdit, MEMIT, and other weight edits decay under later fine-tuning.
 
 - **[Believe It or Not: How Deeply do LLMs Believe Implanted Facts?](https://arxiv.org/abs/2510.17941)** [![arXiv](https://img.shields.io/badge/arXiv-2510.17941-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2510.17941)<br>
-  <sub>*Stewart Slocum et al.* · 2025-10-20 · 40 citations</sub><br>
+  <sub>*Stewart Slocum et al.* · 2025-10-20 · 41 citations</sub><br>
   Measures how deeply implanted facts are believed, finding that mechanistic weight editors implant shallower beliefs than synthetic-document fine-tuning.
 
 - **[Is Model Editing Built on Sand? Revealing Its Illusory Success and Fragile Foundation](https://arxiv.org/abs/2510.00625)** [![arXiv](https://img.shields.io/badge/arXiv-2510.00625-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2510.00625)<br>
@@ -1122,7 +1150,7 @@ Entries are sorted newest first within each section. Every entry has been checke
   Shows that bilinear relational structure is what lets a weight edit carry over to reverse and implied facts.
 
 - **[The Mirage of Model Editing: Revisiting Evaluation in the Wild](https://arxiv.org/abs/2502.11177)** [![ACL 2025](https://img.shields.io/badge/ACL_2025-blue?style=flat-square)](https://arxiv.org/abs/2502.11177) [![Code](https://img.shields.io/github/stars/WanliYoung/Revisit-Editing-Evaluation?style=flat-square&logo=github&label=Code)](https://github.com/WanliYoung/Revisit-Editing-Evaluation)<br>
-  <sub>*Wanli Yang et al.* · 2025-02-16 · 42 citations</sub><br>
+  <sub>*Wanli Yang et al.* · 2025-02-16 · 43 citations</sub><br>
   Re-evaluates popular editors in realistic generation settings and finds their reported success largely disappears.
 
 - **[Rebuilding ROME : Resolving Model Collapse during Sequential Model Editing](https://arxiv.org/abs/2403.07175)** [![EMNLP 2024](https://img.shields.io/badge/EMNLP_2024-blue?style=flat-square)](https://arxiv.org/abs/2403.07175) [![Code](https://img.shields.io/github/stars/scalable-model-editing/rebuilding-rome?style=flat-square&logo=github&label=Code)](https://github.com/scalable-model-editing/rebuilding-rome)<br>
@@ -1134,11 +1162,11 @@ Entries are sorted newest first within each section. Every entry has been checke
   Shows that even a single locate-then-edit weight update can collapse an LLM, and proposes perplexity as a cheap collapse signal.
 
 - **[Model Editing at Scale leads to Gradual and Catastrophic Forgetting](https://arxiv.org/abs/2401.07453)** [![Findings of ACL 2024](https://img.shields.io/badge/Findings_of_ACL_2024-blue?style=flat-square)](https://arxiv.org/abs/2401.07453)<br>
-  <sub>*Akshat Gupta et al.* · 2024-01-15 · 140 citations</sub><br>
+  <sub>*Akshat Gupta et al.* · 2024-01-15 · 143 citations</sub><br>
   Shows that sequential ROME and MEMIT edits first erode and then abruptly collapse model ability.
 
 - **[Model Editing Harms General Abilities of Large Language Models: Regularization to the Rescue](https://arxiv.org/abs/2401.04700)** [![EMNLP 2024](https://img.shields.io/badge/EMNLP_2024-blue?style=flat-square)](https://arxiv.org/abs/2401.04700) [![Code](https://img.shields.io/github/stars/JasonForJoy/Model-Editing-Hurt?style=flat-square&logo=github&label=Code)](https://github.com/JasonForJoy/Model-Editing-Hurt)<br>
-  <sub>*Jia-Chen Gu et al.* · 2024-01-09 · 180 citations</sub><br>
+  <sub>*Jia-Chen Gu et al.* · 2024-01-09 · 182 citations</sub><br>
   Measures how weight editing damages general abilities, traces it to overfitting of edited weights, and regularizes the edit to prevent it.
 
 - **[Edit at your own risk: evaluating the robustness of edited models to distribution shifts](https://arxiv.org/abs/2303.00046)** [![arXiv](https://img.shields.io/badge/arXiv-2303.00046-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2303.00046)<br>
@@ -1146,18 +1174,22 @@ Entries are sorted newest first within each section. Every entry has been checke
   Studies how weight-edited models behave under distribution shift and finds that edits can quietly hurt robustness.
 
 - **[Does Localization Inform Editing? Surprising Differences in Causality-Based Localization vs. Knowledge Editing in Language Models](https://arxiv.org/abs/2301.04213)** [![NeurIPS 2023](https://img.shields.io/badge/NeurIPS_2023-blue?style=flat-square)](https://arxiv.org/abs/2301.04213) [![Code](https://img.shields.io/github/stars/google/belief-localization?style=flat-square&logo=github&label=Code)](https://github.com/google/belief-localization)<br>
-  <sub>*Peter Hase et al.* · 2023-01-10 · 367 citations</sub><br>
+  <sub>*Peter Hase et al.* · 2023-01-10 · 369 citations</sub><br>
   Finds that where causal tracing localizes a fact barely predicts which layer is best to edit, questioning localization as a guide to weight edits.
 
 <p align="right"><a href="#contents">⬆ back to contents</a></p>
 
 <a id="task-vectors-task-arithmetic-and-model-merging"></a>
-### Task Vectors, Task Arithmetic and Model Merging (57)
+### Task Vectors, Task Arithmetic and Model Merging (58)
 
 *Treating fine-tuning deltas as vectors to add, negate, and combine, and merging trained models directly in weight space.*
 
+- **[BasisMerge: Continual Merging of Vision-Language-Action Policies with Protected Singular Subspaces](https://arxiv.org/abs/2612.47872)** [![arXiv](https://img.shields.io/badge/arXiv-2612.47872-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.47872)<br>
+  <sub>*Weidong Wang et al.* · 2026-12-30 · 0 citations</sub><br>
+  Merges robot policies one after another under a fixed rank budget, shielding the dominant singular directions of earlier updates so that new skills do not overwrite old ones.
+
 - **[One BF16 Step Away: Why Model Merges Jump and Post-Training Updates Compress Well](https://arxiv.org/abs/2612.46812)** [![arXiv](https://img.shields.io/badge/arXiv-2612.46812-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.46812)<br>
-  <sub>*Jinghan Yu et al.* · 2026-12-29</sub><br>
+  <sub>*Jinghan Yu et al.* · 2026-12-29 · 0 citations</sub><br>
   Shows that rounding a merge to BF16 can flip many weights together near a 50/50 mix, because post-training often moves a weight by just one representable step, and offers stochastic rounding as a remedy.
 
 - **[ModuleFit: Preserving Module Composition in Model Merge](https://arxiv.org/abs/2612.44671)** [![arXiv](https://img.shields.io/badge/arXiv-2612.44671-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.44671) [![Code](https://img.shields.io/github/stars/inclusionAI/Uni-merge?style=flat-square&logo=github&label=Code)](https://github.com/inclusionAI/Uni-merge)<br>
@@ -1309,15 +1341,15 @@ Entries are sorted newest first within each section. Every entry has been checke
   Merges checkpoints during LLM pre-training and shows that the merges predict the gains of learning-rate annealing.
 
 - **[No Task Left Behind: Isotropic Model Merging with Common and Task-Specific Subspaces](https://arxiv.org/abs/2502.04959)** [![ICML 2025](https://img.shields.io/badge/ICML_2025-blue?style=flat-square)](https://arxiv.org/abs/2502.04959) [![Code](https://img.shields.io/github/stars/danielm1405/iso-merging?style=flat-square&logo=github&label=Code)](https://github.com/danielm1405/iso-merging)<br>
-  <sub>*Daniel Marczak et al.* · 2025-02-07 · 168 citations</sub><br>
+  <sub>*Daniel Marczak et al.* · 2025-02-07 · 169 citations</sub><br>
   Merges by flattening the singular-value spectrum of the summed task matrix, with separate common and task-specific subspaces (Iso-C, Iso-CTS).
 
 - **[Task Singular Vectors: Reducing Task Interference in Model Merging](https://arxiv.org/abs/2412.00081)** [![CVPR 2025](https://img.shields.io/badge/CVPR_2025-blue?style=flat-square)](https://arxiv.org/abs/2412.00081) [![Code](https://img.shields.io/github/stars/AntoAndGar/task_singular_vectors?style=flat-square&logo=github&label=Code)](https://github.com/AntoAndGar/task_singular_vectors)<br>
-  <sub>*Antonio Andrea Gargiulo et al.* · 2024-11-26 · 245 citations</sub><br>
+  <sub>*Antonio Andrea Gargiulo et al.* · 2024-11-26 · 247 citations</sub><br>
   Analyses task vectors layer by layer through their singular vectors, which enables compression and interference-aware merging (TSV-Merge).
 
 - **[Model merging with SVD to tie the Knots](https://arxiv.org/abs/2410.19735)** [![ICLR 2025](https://img.shields.io/badge/ICLR_2025-blue?style=flat-square)](https://arxiv.org/abs/2410.19735) [![Code](https://img.shields.io/github/stars/gstoica27/KnOTS?style=flat-square&logo=github&label=Code)](https://github.com/gstoica27/KnOTS)<br>
-  <sub>*George Stoica et al.* · 2024-10-25 · 206 citations</sub><br>
+  <sub>*George Stoica et al.* · 2024-10-25 · 208 citations</sub><br>
   Aligns LoRA updates in a shared SVD basis before merging so that existing merging methods work on LoRA models (KnOTS).
 
 - **[What Matters for Model Merging at Scale?](https://arxiv.org/abs/2410.03617)** [![arXiv](https://img.shields.io/badge/arXiv-2410.03617-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2410.03617)<br>
@@ -1325,15 +1357,15 @@ Entries are sorted newest first within each section. Every entry has been checke
   Systematic study of merging LLMs up to 64B parameters, showing how base-model quality and size change what works.
 
 - **[Localizing Task Information for Improved Model Merging and Compression](https://arxiv.org/abs/2405.07813)** [![ICML 2024](https://img.shields.io/badge/ICML_2024-blue?style=flat-square)](https://arxiv.org/abs/2405.07813) [![Code](https://img.shields.io/github/stars/nik-dim/tall_masks?style=flat-square&logo=github&label=Code)](https://github.com/nik-dim/tall_masks)<br>
-  <sub>*Ke Wang et al.* · 2024-05-13 · 180 citations</sub><br>
+  <sub>*Ke Wang et al.* · 2024-05-13 · 182 citations</sub><br>
   Shows that task information survives merging and can be localized in weights with binary masks, enabling near-lossless recovery (TALL masks).
 
 - **[Evolutionary Optimization of Model Merging Recipes](https://arxiv.org/abs/2403.13187)** [![Nature Machine Intelligence 2025](https://img.shields.io/badge/Nature_Machine_Intelligence_2025-blue?style=flat-square)](https://arxiv.org/abs/2403.13187) [![Code](https://img.shields.io/github/stars/SakanaAI/evolutionary-model-merge?style=flat-square&logo=github&label=Code)](https://github.com/SakanaAI/evolutionary-model-merge)<br>
-  <sub>*Takuya Akiba et al.* · 2024-03-19 · 306 citations</sub><br>
+  <sub>*Takuya Akiba et al.* · 2024-03-19 · 307 citations</sub><br>
   Uses evolutionary search over parameter-space and layer-routing merge recipes to build new models automatically.
 
 - **[Language Models are Super Mario: Absorbing Abilities from Homologous Models as a Free Lunch](https://arxiv.org/abs/2311.03099)** [![ICML 2024](https://img.shields.io/badge/ICML_2024-blue?style=flat-square)](https://arxiv.org/abs/2311.03099) [![Code](https://img.shields.io/github/stars/yule-BUAA/MergeLM?style=flat-square&logo=github&label=Code)](https://github.com/yule-BUAA/MergeLM)<br>
-  <sub>*Le Yu et al.* · 2023-11-06 · 1,040 citations</sub><br>
+  <sub>*Le Yu et al.* · 2023-11-06 · 1,044 citations</sub><br>
   Shows that most fine-tuning delta parameters can be randomly dropped and the rest rescaled, which makes merging LLM deltas easy (DARE).
 
 - **[Transformer Fusion with Optimal Transport](https://arxiv.org/abs/2310.05719)** [![ICLR 2024](https://img.shields.io/badge/ICLR_2024-blue?style=flat-square)](https://arxiv.org/abs/2310.05719) [![Code](https://img.shields.io/github/stars/graldij/transformer-fusion?style=flat-square&logo=github&label=Code)](https://github.com/graldij/transformer-fusion)<br>
@@ -1349,15 +1381,15 @@ Entries are sorted newest first within each section. Every entry has been checke
   Learns task-wise and layer-wise merging coefficients without labels by minimizing prediction entropy (AdaMerging).
 
 - **[LoraHub: Efficient Cross-Task Generalization via Dynamic LoRA Composition](https://arxiv.org/abs/2307.13269)** [![COLM 2024](https://img.shields.io/badge/COLM_2024-blue?style=flat-square)](https://arxiv.org/abs/2307.13269) [![Code](https://img.shields.io/github/stars/sail-sg/lorahub?style=flat-square&logo=github&label=Code)](https://github.com/sail-sg/lorahub)<br>
-  <sub>*Chengsong Huang et al.* · 2023-07-25 · 510 citations</sub><br>
+  <sub>*Chengsong Huang et al.* · 2023-07-25 · 512 citations</sub><br>
   Composes many LoRA modules for a new task with a few examples and gradient-free search over the combination weights (LoraHub).
 
 - **[TIES-Merging: Resolving Interference When Merging Models](https://arxiv.org/abs/2306.01708)** [![NeurIPS 2023](https://img.shields.io/badge/NeurIPS_2023-blue?style=flat-square)](https://arxiv.org/abs/2306.01708) [![Code](https://img.shields.io/github/stars/prateeky2806/ties-merging?style=flat-square&logo=github&label=Code)](https://github.com/prateeky2806/ties-merging)<br>
-  <sub>*Prateek Yadav et al.* · 2023-06-02 · 1,298 citations</sub><br>
+  <sub>*Prateek Yadav et al.* · 2023-06-02 · 1,306 citations</sub><br>
   Resolves interference between task vectors by trimming small deltas and electing a sign per parameter before merging (TIES-Merging).
 
 - **[Task Arithmetic in the Tangent Space: Improved Editing of Pre-Trained Models](https://arxiv.org/abs/2305.12827)** [![NeurIPS 2023](https://img.shields.io/badge/NeurIPS_2023-blue?style=flat-square)](https://arxiv.org/abs/2305.12827) [![Code](https://img.shields.io/github/stars/gortizji/tangent_task_arithmetic?style=flat-square&logo=github&label=Code)](https://github.com/gortizji/tangent_task_arithmetic)<br>
-  <sub>*Guillermo Ortiz-Jimenez et al.* · 2023-05-22 · 324 citations</sub><br>
+  <sub>*Guillermo Ortiz-Jimenez et al.* · 2023-05-22 · 325 citations</sub><br>
   Explains task arithmetic through weight disentanglement and shows that fine-tuning in the tangent space makes task vectors compose better.
 
 - **[ZipIt! Merging Models from Different Tasks without Training](https://arxiv.org/abs/2305.03053)** [![ICLR 2024](https://img.shields.io/badge/ICLR_2024-blue?style=flat-square)](https://arxiv.org/abs/2305.03053) [![Code](https://img.shields.io/github/stars/gstoica27/ZipIt?style=flat-square&logo=github&label=Code)](https://github.com/gstoica27/ZipIt)<br>
@@ -1365,31 +1397,35 @@ Entries are sorted newest first within each section. Every entry has been checke
   Merges differently initialized models trained on different tasks by zipping redundant features within and across models (ZipIt!).
 
 - **[Dataless Knowledge Fusion by Merging Weights of Language Models](https://arxiv.org/abs/2212.09849)** [![ICLR 2023](https://img.shields.io/badge/ICLR_2023-blue?style=flat-square)](https://arxiv.org/abs/2212.09849) [![Code](https://img.shields.io/github/stars/bloomberg/dataless-model-merging?style=flat-square&logo=github&label=Code)](https://github.com/bloomberg/dataless-model-merging)<br>
-  <sub>*Xisen Jin et al.* · 2022-12-19 · 515 citations</sub><br>
+  <sub>*Xisen Jin et al.* · 2022-12-19 · 517 citations</sub><br>
   Merges linear layers in closed form by solving a regression on stored activation statistics, with no training data (RegMean).
 
 - **[Editing Models with Task Arithmetic](https://arxiv.org/abs/2212.04089)** [![ICLR 2023](https://img.shields.io/badge/ICLR_2023-blue?style=flat-square)](https://arxiv.org/abs/2212.04089) [![Code](https://img.shields.io/github/stars/mlfoundations/task_vectors?style=flat-square&logo=github&label=Code)](https://github.com/mlfoundations/task_vectors)<br>
-  <sub>*Gabriel Ilharco et al.* · 2022-12-08 · 1,645 citations</sub><br>
+  <sub>*Gabriel Ilharco et al.* · 2022-12-08 · 1,653 citations</sub><br>
   Introduces task vectors, the weight difference from fine-tuning, and shows that adding, negating, and combining them edits model behaviour.
 
 - **[Git Re-Basin: Merging Models modulo Permutation Symmetries](https://arxiv.org/abs/2209.04836)** [![ICLR 2023](https://img.shields.io/badge/ICLR_2023-blue?style=flat-square)](https://arxiv.org/abs/2209.04836) [![Code](https://img.shields.io/github/stars/samuela/git-re-basin?style=flat-square&logo=github&label=Code)](https://github.com/samuela/git-re-basin)<br>
-  <sub>*Samuel K. Ainsworth et al.* · 2022-09-11 · 679 citations</sub><br>
+  <sub>*Samuel K. Ainsworth et al.* · 2022-09-11 · 680 citations</sub><br>
   Permutes one network's neurons to match another's so independently trained models land in one basin and can be merged (Git Re-Basin).
 
 - **[Model soups: averaging weights of multiple fine-tuned models improves accuracy without increasing inference time](https://arxiv.org/abs/2203.05482)** [![ICML 2022](https://img.shields.io/badge/ICML_2022-blue?style=flat-square)](https://arxiv.org/abs/2203.05482) [![Code](https://img.shields.io/github/stars/mlfoundations/model-soups?style=flat-square&logo=github&label=Code)](https://github.com/mlfoundations/model-soups)<br>
-  <sub>*Mitchell Wortsman et al.* · 2022-03-10 · 2,171 citations</sub><br>
+  <sub>*Mitchell Wortsman et al.* · 2022-03-10 · 2,179 citations</sub><br>
   Shows that averaging the weights of several fine-tuned models beats selecting the best one, establishing weight-space ensembling (model soups).
 
 - **[Merging Models with Fisher-Weighted Averaging](https://arxiv.org/abs/2111.09832)** [![NeurIPS 2022](https://img.shields.io/badge/NeurIPS_2022-blue?style=flat-square)](https://arxiv.org/abs/2111.09832) [![Code](https://img.shields.io/github/stars/mmatena/model_merging?style=flat-square&logo=github&label=Code)](https://github.com/mmatena/model_merging)<br>
-  <sub>*Michael Matena and Colin Raffel* · 2021-11-18 · 856 citations</sub><br>
+  <sub>*Michael Matena and Colin Raffel* · 2021-11-18 · 858 citations</sub><br>
   Frames merging as combining posteriors and weights each parameter by its Fisher information when averaging models.
 
 <p align="right"><a href="#contents">⬆ back to contents</a></p>
 
 <a id="weight-space-learning"></a>
-### Weight-Space Learning (44)
+### Weight-Space Learning (45)
 
 *Networks that take other networks' weights as input, including equivariant metanetworks, neural functionals, and weight embeddings.*
+
+- **[Weight-Space 3D Object Localization on Real-World NeRFs](https://arxiv.org/abs/2612.49149)** [![arXiv](https://img.shields.io/badge/arXiv-2612.49149-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.49149)<br>
+  <sub>*Azeez Abdikarim et al.* · 2026-12-30 · 0 citations</sub><br>
+  Scales weight-space learning to real scenes by predicting 3D boxes straight from the fitted parameters of thousands of NeRFs, far faster than rendering views, though with looser boxes.
 
 - **[What Does the Latent Space of a Weight-Space Foundation Model Support?](https://arxiv.org/abs/2612.32780)** [![arXiv](https://img.shields.io/badge/arXiv-2612.32780-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.32780)<br>
   <sub>*Quan Mai* · 2026-12-20 · 0 citations</sub><br>
@@ -1400,7 +1436,7 @@ Entries are sorted newest first within each section. Every entry has been checke
   Audits a perfect-scoring weight-space LoRA backdoor detector by checking which adapters actually carry working backdoors, showing it mostly flags training intensity and can be evaded by spreading or data-matching the update.
 
 - **[Theta: A Foundation Model of Neural Networks](https://arxiv.org/abs/2612.25075)** [![arXiv](https://img.shields.io/badge/arXiv-2612.25075-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.25075) [![Code](https://img.shields.io/github/stars/weightspacelabs/theta?style=flat-square&logo=github&label=Code)](https://github.com/weightspacelabs/theta)<br>
-  <sub>*Boris Knyazev et al.* · 2026-12-15 · 4 citations</sub><br>
+  <sub>*Boris Knyazev et al.* · 2026-12-15 · 5 citations</sub><br>
   Scales weight-space autoencoding to 3B parameters and 50,000 open-weight models, giving one latent space in which arbitrary networks can be embedded, reconstructed and optimized.
 
 - **[LoRA Scope: Semantic Change Probing for LoRA Search and Evaluation](https://arxiv.org/abs/2612.14821)** [![arXiv](https://img.shields.io/badge/arXiv-2612.14821-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.14821)<br>
@@ -1500,7 +1536,7 @@ Entries are sorted newest first within each section. Every entry has been checke
   Extends graph metanetworks to be equivariant to scaling symmetries as well as permutations (ScaleGMN).
 
 - **[Towards Scalable and Versatile Weight Space Learning](https://arxiv.org/abs/2406.09997)** [![ICML 2024](https://img.shields.io/badge/ICML_2024-blue?style=flat-square)](https://arxiv.org/abs/2406.09997) [![Code](https://img.shields.io/github/stars/HSG-AIML/SANE?style=flat-square&logo=github&label=Code)](https://github.com/HSG-AIML/SANE)<br>
-  <sub>*Konstantin Schürholt et al.* · 2024-06-14 · 75 citations</sub><br>
+  <sub>*Konstantin Schürholt et al.* · 2024-06-14 · 76 citations</sub><br>
   Scales weight-space representation learning to large models by processing weights as sequences of tokens, for both analysis and generation (SANE).
 
 - **[Interpreting the Weight Space of Customized Diffusion Models](https://arxiv.org/abs/2406.09413)** [![NeurIPS 2024](https://img.shields.io/badge/NeurIPS_2024-blue?style=flat-square)](https://arxiv.org/abs/2406.09413) [![Code](https://img.shields.io/github/stars/snap-research/weights2weights?style=flat-square&logo=github&label=Code)](https://github.com/snap-research/weights2weights)<br>
@@ -1524,7 +1560,7 @@ Entries are sorted newest first within each section. Every entry has been checke
   Automatically constructs permutation-equivariant layers for any weight space, including RNNs and transformers, which removes per-architecture design.
 
 - **[Improved Generalization of Weight Space Networks via Augmentations](https://arxiv.org/abs/2402.04081)** [![ICML 2024](https://img.shields.io/badge/ICML_2024-blue?style=flat-square)](https://arxiv.org/abs/2402.04081) [![Code](https://img.shields.io/github/stars/AvivSham/deep-weight-space-augmentations?style=flat-square&logo=github&label=Code)](https://github.com/AvivSham/deep-weight-space-augmentations)<br>
-  <sub>*Aviv Shamsian et al.* · 2024-02-06 · 32 citations</sub><br>
+  <sub>*Aviv Shamsian et al.* · 2024-02-06 · 33 citations</sub><br>
   Diagnoses overfitting in weight-space networks and fixes it with symmetry-preserving weight-space augmentations, including MixUp in weight space.
 
 - **[Graph Metanetworks for Processing Diverse Neural Architectures](https://arxiv.org/abs/2312.04501)** [![ICLR 2024](https://img.shields.io/badge/ICLR_2024-blue?style=flat-square)](https://arxiv.org/abs/2312.04501)<br>
@@ -1544,15 +1580,15 @@ Entries are sorted newest first within each section. Every entry has been checke
   Builds attention-based neural functional transformers that process weight spaces while respecting their permutation symmetry.
 
 - **[Permutation Equivariant Neural Functionals](https://arxiv.org/abs/2302.14040)** [![NeurIPS 2023](https://img.shields.io/badge/NeurIPS_2023-blue?style=flat-square)](https://arxiv.org/abs/2302.14040) [![Code](https://img.shields.io/github/stars/AllanYangZhou/nfn?style=flat-square&logo=github&label=Code)](https://github.com/AllanYangZhou/nfn)<br>
-  <sub>*Allan Zhou et al.* · 2023-02-27 · 113 citations</sub><br>
+  <sub>*Allan Zhou et al.* · 2023-02-27 · 114 citations</sub><br>
   Introduces neural functionals: permutation-equivariant layers that take a network's weights as input and output predictions or new weights.
 
 - **[Deep Learning on Implicit Neural Representations of Shapes](https://arxiv.org/abs/2302.05438)** [![ICLR 2023](https://img.shields.io/badge/ICLR_2023-blue?style=flat-square)](https://arxiv.org/abs/2302.05438) [![Code](https://img.shields.io/github/stars/CVLAB-Unibo/inr2vec?style=flat-square&logo=github&label=Code)](https://github.com/CVLAB-Unibo/inr2vec)<br>
-  <sub>*Luca De Luigi et al.* · 2023-02-10 · 85 citations</sub><br>
+  <sub>*Luca De Luigi et al.* · 2023-02-10 · 86 citations</sub><br>
   Embeds the weights of implicit neural representations so downstream deep learning runs on weights instead of on the underlying shapes (inr2vec).
 
 - **[Equivariant Architectures for Learning in Deep Weight Spaces](https://arxiv.org/abs/2301.12780)** [![ICML 2023](https://img.shields.io/badge/ICML_2023-blue?style=flat-square)](https://arxiv.org/abs/2301.12780) [![Code](https://img.shields.io/github/stars/AvivNavon/DWSNets?style=flat-square&logo=github&label=Code)](https://github.com/AvivNavon/DWSNets)<br>
-  <sub>*Aviv Navon et al.* · 2023-01-30 · 167 citations</sub><br>
+  <sub>*Aviv Navon et al.* · 2023-01-30 · 169 citations</sub><br>
   Characterizes the layers that are equivariant to neuron permutations in MLP weight spaces and builds DWSNets, a founding metanetwork architecture.
 
 - **[From data to functa: Your data point is a function and you can treat it like one](https://arxiv.org/abs/2201.12204)** [![ICML 2022](https://img.shields.io/badge/ICML_2022-blue?style=flat-square)](https://arxiv.org/abs/2201.12204) [![Code](https://img.shields.io/github/stars/deepmind/functa?style=flat-square&logo=github&label=Code)](https://github.com/deepmind/functa)<br>
@@ -1564,7 +1600,7 @@ Entries are sorted newest first within each section. Every entry has been checke
   Self-supervised hyper-representations of model weights that predict model characteristics such as accuracy and hyperparameters.
 
 - **[Predicting Neural Network Accuracy from Weights](https://arxiv.org/abs/2002.11448)** [![arXiv](https://img.shields.io/badge/arXiv-2002.11448-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2002.11448) [![Code](https://img.shields.io/badge/Code-available-success?style=flat-square)](https://github.com/google-research/google-research/tree/master/dnn_predict_accuracy)<br>
-  <sub>*Thomas Unterthiner et al.* · 2020-02-26 · 175 citations</sub><br>
+  <sub>*Thomas Unterthiner et al.* · 2020-02-26 · 176 citations</sub><br>
   Shows that a network's test accuracy can be predicted from its weights alone, and releases a large dataset of trained CNNs.
 
 <p align="right"><a href="#contents">⬆ back to contents</a></p>
@@ -1643,11 +1679,11 @@ Entries are sorted newest first within each section. Every entry has been checke
   Trains a neural compiler to generate LoRA adapters that edit a frozen interpreter's weights from a natural-language function description.
 
 - **[Doc-to-LoRA: Learning to Instantly Internalize Contexts](https://arxiv.org/abs/2602.15902)** [![arXiv](https://img.shields.io/badge/arXiv-2602.15902-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2602.15902)<br>
-  <sub>*Rujikorn Charakorn et al.* · 2026-02-13 · 99 citations</sub><br>
+  <sub>*Rujikorn Charakorn et al.* · 2026-02-13 · 101 citations</sub><br>
   A hypernetwork writes a document's content into LoRA weights in one pass, internalizing context without fine-tuning.
 
 - **[SHINE: A Scalable In-Context Hypernetwork for Mapping Context to LoRA in a Single Pass](https://arxiv.org/abs/2602.06358)** [![arXiv](https://img.shields.io/badge/arXiv-2602.06358-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2602.06358) [![Code](https://img.shields.io/github/stars/MuLabPKU/SHINE?style=flat-square&logo=github&label=Code)](https://github.com/MuLabPKU/SHINE)<br>
-  <sub>*Yewei Liu et al.* · 2026-02-06 · 51 citations</sub><br>
+  <sub>*Yewei Liu et al.* · 2026-02-06 · 53 citations</sub><br>
   Reuses a frozen LLM as an in-context hypernetwork that maps a context directly to LoRA weights.
 
 - **[DeepWeightFlow: Re-Basined Flow Matching for Generating Neural Network Weights](https://arxiv.org/abs/2601.05052)** [![ICLR 2026](https://img.shields.io/badge/ICLR_2026-blue?style=flat-square)](https://arxiv.org/abs/2601.05052)<br>
@@ -1735,15 +1771,23 @@ Entries are sorted newest first within each section. Every entry has been checke
   A graph hypernetwork that predicts parameters for unseen architectures in one forward pass (GHN-2).
 
 - **[HyperNetworks](https://arxiv.org/abs/1609.09106)** [![ICLR 2017](https://img.shields.io/badge/ICLR_2017-blue?style=flat-square)](https://arxiv.org/abs/1609.09106)<br>
-  <sub>*David Ha et al.* · 2016-09-27 · 2,249 citations</sub><br>
+  <sub>*David Ha et al.* · 2016-09-27 · 2,253 citations</sub><br>
   Introduces hypernetworks, small networks that generate the weights of a larger main network.
 
 <p align="right"><a href="#contents">⬆ back to contents</a></p>
 
 <a id="weight-based-interpretability"></a>
-### Weight-Based Interpretability (28)
+### Weight-Based Interpretability (30)
 
 *Reading what a network computes directly from its parameters, including parameter decomposition and circuit-level weight edits.*
+
+- **[RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded](https://arxiv.org/abs/2612.45376)** [![arXiv](https://img.shields.io/badge/arXiv-2612.45376-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.45376) [![Code](https://img.shields.io/github/stars/ely2ba/rl-can-be-unscrambled?style=flat-square&logo=github&label=Code)](https://github.com/ely2ba/rl-can-be-unscrambled)<br>
+  <sub>*Ely Sheikh* · 2026-12-28 · 0 citations</sub><br>
+  Uses the weight change between two RL checkpoints as evidence of which responses were really rewarded, so a developer's training claims can be checked against the weights.
+
+- **[Unveil: Detecting Disguised Refusal Removal in Language Models](https://arxiv.org/abs/2612.47488)** [![arXiv](https://img.shields.io/badge/arXiv-2612.47488-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.47488) [![Code](https://img.shields.io/github/stars/paultrust26/UNVEIL?style=flat-square&logo=github&label=Code)](https://github.com/paultrust26/UNVEIL)<br>
+  <sub>*Paul Trust* · 2026-12-27 · 0 citations</sub><br>
+  Detects abliterated checkpoints from weights even when the edit is hidden behind function-preserving reparameterizations, by undoing those symmetries before looking for low-rank removals.
 
 - **[LoCUS: Causally Localizing Concepts in the Weights of Vision Encoders](https://arxiv.org/abs/2612.22145)** [![arXiv](https://img.shields.io/badge/arXiv-2612.22145-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.22145)<br>
   <sub>*Francesco Gentile et al.* · 2026-12-14 · 0 citations</sub><br>
@@ -1753,7 +1797,7 @@ Entries are sorted newest first within each section. Every entry has been checke
   <sub>*Knud Rasmus Sønderbek et al.* · 2026-11-30 · 0 citations</sub><br>
   Adds a weights-only check of what each SPD subcomponent reads, writes and routes downstream, showing that a sparse importance assignment can coexist with a mechanism that is still spread across subcomponents.
 
-- **[Interpreting Language Model Parameters](https://arxiv.org/abs/2610.20748)** [![arXiv](https://img.shields.io/badge/arXiv-2610.20748-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2610.20748)<br>
+- **[Interpreting Language Model Parameters](https://arxiv.org/abs/2610.20748)** [![arXiv](https://img.shields.io/badge/arXiv-2610.20748-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2610.20748) [![Code](https://img.shields.io/github/stars/goodfire-ai/param-decomp?style=flat-square&logo=github&label=Code)](https://github.com/goodfire-ai/param-decomp)<br>
   <sub>*Lucius Bushnaq et al.* · 2026-10-14 · 7 citations</sub><br>
   Decomposes a 67M-parameter language model's weights into rank-one subcomponents and uses them to edit behaviour.
 
@@ -1793,7 +1837,7 @@ Entries are sorted newest first within each section. Every entry has been checke
   <sub>*Francesco Gentile et al.* · 2026-03-25 · 7 citations</sub><br>
   Interprets CLIP attention heads data-free by reading their value-output singular vectors as sparse concept combinations (SITH).
 
-- **[What Does a Sparse Autoencoder Feature Do? A Weight-Based Account](https://arxiv.org/abs/2601.22447)** [![NeurIPS 2026](https://img.shields.io/badge/NeurIPS_2026-blue?style=flat-square)](https://arxiv.org/abs/2601.22447)<br>
+- **[What Does a Sparse Autoencoder Feature Do? A Weight-Based Account](https://arxiv.org/abs/2601.22447)** [![NeurIPS 2026](https://img.shields.io/badge/NeurIPS_2026-blue?style=flat-square)](https://arxiv.org/abs/2601.22447) [![Code](https://img.shields.io/github/stars/ArkciaTheDragon/what-sae-features-do?style=flat-square&logo=github&label=Code)](https://github.com/ArkciaTheDragon/what-sae-features-do)<br>
   <sub>*Yiting Liu and Zhi-Hong Deng* · 2026-01-30 · 0 citations</sub><br>
   Explains what SAE features do from model weights alone, without activation data.
 
@@ -1825,7 +1869,7 @@ Entries are sorted newest first within each section. Every entry has been checke
   <sub>*Thomas Dooms et al.* · 2025-04-03 · 6 citations</sub><br>
   A tensor-network architecture whose computations can be read from its weights by diagonalization.
 
-- **[Interpretability in Parameter Space: Minimizing Mechanistic Description Length with Attribution-based Parameter Decomposition](https://arxiv.org/abs/2501.14926)** [![arXiv](https://img.shields.io/badge/arXiv-2501.14926-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2501.14926)<br>
+- **[Interpretability in Parameter Space: Minimizing Mechanistic Description Length with Attribution-based Parameter Decomposition](https://arxiv.org/abs/2501.14926)** [![arXiv](https://img.shields.io/badge/arXiv-2501.14926-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2501.14926) [![Code](https://img.shields.io/github/stars/ApolloResearch/apd?style=flat-square&logo=github&label=Code)](https://github.com/ApolloResearch/apd)<br>
   <sub>*Dan Braun et al.* · 2025-01-24 · 31 citations</sub><br>
   Decomposes a network's parameters into faithful, minimal, and simple mechanism components (APD).
 
@@ -1841,20 +1885,20 @@ Entries are sorted newest first within each section. Every entry has been checke
   <sub>*Michael T. Pearce et al.* · 2024-10-10 · 42 citations</sub><br>
   Shows that bilinear MLPs can be interpreted directly from weights by eigendecomposing their interaction tensors, with no data.
 
-- **[Talking Heads: Understanding Inter-layer Communication in Transformer Language Models](https://arxiv.org/abs/2406.09519)** [![NeurIPS 2024](https://img.shields.io/badge/NeurIPS_2024-blue?style=flat-square)](https://arxiv.org/abs/2406.09519)<br>
+- **[Talking Heads: Understanding Inter-layer Communication in Transformer Language Models](https://arxiv.org/abs/2406.09519)** [![NeurIPS 2024](https://img.shields.io/badge/NeurIPS_2024-blue?style=flat-square)](https://arxiv.org/abs/2406.09519) [![Code](https://img.shields.io/github/stars/jmerullo/talking_heads?style=flat-square&logo=github&label=Code)](https://github.com/jmerullo/talking_heads)<br>
   <sub>*Jack Merullo et al.* · 2024-06-13 · 59 citations</sub><br>
   Finds low-rank communication channels between attention heads from SVDs of weight matrices and edits them to change behaviour.
 
-- **[Analyzing Transformers in Embedding Space](https://arxiv.org/abs/2209.02535)** [![ACL 2023](https://img.shields.io/badge/ACL_2023-blue?style=flat-square)](https://arxiv.org/abs/2209.02535)<br>
-  <sub>*Guy Dar et al.* · 2022-09-06 · 179 citations</sub><br>
+- **[Analyzing Transformers in Embedding Space](https://arxiv.org/abs/2209.02535)** [![ACL 2023](https://img.shields.io/badge/ACL_2023-blue?style=flat-square)](https://arxiv.org/abs/2209.02535) [![Code](https://img.shields.io/github/stars/guyd1995/embedding-space?style=flat-square&logo=github&label=Code)](https://github.com/guyd1995/embedding-space)<br>
+  <sub>*Guy Dar et al.* · 2022-09-06 · 180 citations</sub><br>
   Projects all transformer parameters into the embedding space so weights can be read directly without running inputs.
 
 - **[Transformer Feed-Forward Layers Build Predictions by Promoting Concepts in the Vocabulary Space](https://arxiv.org/abs/2203.14680)** [![EMNLP 2022](https://img.shields.io/badge/EMNLP_2022-blue?style=flat-square)](https://arxiv.org/abs/2203.14680)<br>
-  <sub>*Mor Geva et al.* · 2022-03-28 · 732 citations</sub><br>
+  <sub>*Mor Geva et al.* · 2022-03-28 · 733 citations</sub><br>
   Reads FFN value vectors by projecting them onto the vocabulary, and uses the reading to switch off weights that promote toxic tokens.
 
-- **[Transformer Feed-Forward Layers Are Key-Value Memories](https://arxiv.org/abs/2012.14913)** [![EMNLP 2021](https://img.shields.io/badge/EMNLP_2021-blue?style=flat-square)](https://arxiv.org/abs/2012.14913)<br>
-  <sub>*Mor Geva et al.* · 2020-12-29 · 2,002 citations</sub><br>
+- **[Transformer Feed-Forward Layers Are Key-Value Memories](https://arxiv.org/abs/2012.14913)** [![EMNLP 2021](https://img.shields.io/badge/EMNLP_2021-blue?style=flat-square)](https://arxiv.org/abs/2012.14913) [![Code](https://img.shields.io/github/stars/mega002/ff-layers?style=flat-square&logo=github&label=Code)](https://github.com/mega002/ff-layers)<br>
+  <sub>*Mor Geva et al.* · 2020-12-29 · 2,010 citations</sub><br>
   Shows that FFN layers act as key-value memories whose weight rows can be read as input patterns and output distributions, the basis for MLP-targeted editing.
 
 <p align="right"><a href="#contents">⬆ back to contents</a></p>
@@ -1906,7 +1950,7 @@ Entries are sorted newest first within each section. Every entry has been checke
   Benchmarks LLM agents at reading and rewriting the weights of small open language models, from inferring how a model was modified to installing new facts or skills, and shows a wide gap between frontier and open-weights editors.
 
 - **[WeightBench: Evaluating Language Models as Weight-Space Programmers](https://arxiv.org/abs/2611.18553)** [![arXiv](https://img.shields.io/badge/arXiv-2611.18553-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.18553) [![Code](https://img.shields.io/github/stars/Aayush-Marasini/WeightBench?style=flat-square&logo=github&label=Code)](https://github.com/Aayush-Marasini/WeightBench)<br>
-  <sub>*Aayush Marasini et al.* · 2026-11-13 · 37 citations</sub><br>
+  <sub>*Aayush Marasini et al.* · 2026-11-13 · 38 citations</sub><br>
   A benchmark of reading, repairing, and writing tasks that scores LLMs as weight-space programmers, from tiny policies up to 7B language models, including edits that should be refused as impossible.
 
 - **[wsplab: Weight-space programming, end to end](https://github.com/Ahmedn1/wsplab)** [![Software (open source)](https://img.shields.io/badge/Software_%28open_source%29-blue?style=flat-square)](https://github.com/Ahmedn1/wsplab) [![Code](https://img.shields.io/github/stars/Ahmedn1/wsplab?style=flat-square&logo=github&label=Code)](https://github.com/Ahmedn1/wsplab)<br>
@@ -1930,11 +1974,11 @@ Entries are sorted newest first within each section. Every entry has been checke
   Tool that expresses checkpoint surgery (merging, low-rank rewriting, casting, upcycling) as declarative, reproducible plans over weight tensors.
 
 - **[Do Text Edits Generalize to Visual Generation? Benchmarking Cross-Modal Knowledge Editing in UMMs](https://arxiv.org/abs/2606.00477)** [![ICML 2026](https://img.shields.io/badge/ICML_2026-blue?style=flat-square)](https://arxiv.org/abs/2606.00477) [![Code](https://img.shields.io/github/stars/gxx27/UniKE?style=flat-square&logo=github&label=Code)](https://github.com/gxx27/UniKE)<br>
-  <sub>*Xin Gao et al.* · 2026-05-30 · 5 citations</sub><br>
+  <sub>*Xin Gao et al.* · 2026-05-30 · 6 citations</sub><br>
   Benchmark showing that text-side weight edits in unified multimodal models rarely carry over to image generation (UniKE).
 
 - **[Are We Evaluating the Edit Locality of LLM Model Editing Properly?](https://arxiv.org/abs/2601.17343)** [![arXiv](https://img.shields.io/badge/arXiv-2601.17343-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2601.17343)<br>
-  <sub>*Wei Liu et al.* · 2026-01-24 · 11 citations</sub><br>
+  <sub>*Wei Liu et al.* · 2026-01-24 · 12 citations</sub><br>
   Shows that standard CounterFact and zsRE locality metrics are insensitive, and proposes a better protocol for measuring edit locality.
 
 - **[KnowledgeSmith: Uncovering Knowledge Updating in LLMs with Model Editing and Unlearning](https://arxiv.org/abs/2510.02392)** [![ICLR 2026](https://img.shields.io/badge/ICLR_2026-blue?style=flat-square)](https://arxiv.org/abs/2510.02392) [![Code](https://img.shields.io/github/stars/AIFrontierLab/KnowledgeSmith?style=flat-square&logo=github&label=Code)](https://github.com/AIFrontierLab/KnowledgeSmith)<br>
@@ -1962,11 +2006,11 @@ Entries are sorted newest first within each section. Every entry has been checke
   A unified benchmark and library for comparing model fusion and merging methods (FusionBench).
 
 - **[Arcee's MergeKit: A Toolkit for Merging Large Language Models](https://arxiv.org/abs/2403.13257)** [![EMNLP 2024 (Industry)](https://img.shields.io/badge/EMNLP_2024_%28Industry%29-blue?style=flat-square)](https://arxiv.org/abs/2403.13257) [![Code](https://img.shields.io/github/stars/arcee-ai/mergekit?style=flat-square&logo=github&label=Code)](https://github.com/arcee-ai/mergekit)<br>
-  <sub>*Charles Goddard et al.* · 2024-03-20 · 276 citations</sub><br>
+  <sub>*Charles Goddard et al.* · 2024-03-20 · 277 citations</sub><br>
   The standard open-source toolkit for merging LLM weights, implementing task arithmetic, TIES, DARE, SLERP, and layer stacking.
 
 - **[A Comprehensive Study of Knowledge Editing for Large Language Models](https://arxiv.org/abs/2401.01286)** [![arXiv](https://img.shields.io/badge/arXiv-2401.01286-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2401.01286) [![Code](https://img.shields.io/github/stars/zjunlp/EasyEdit?style=flat-square&logo=github&label=Code)](https://github.com/zjunlp/EasyEdit)<br>
-  <sub>*Ningyu Zhang et al.* · 2024-01-02 · 202 citations</sub><br>
+  <sub>*Ningyu Zhang et al.* · 2024-01-02 · 203 citations</sub><br>
   Introduces the KnowEdit benchmark and compares editing methods by where in the model they write knowledge.
 
 - **[EasyEdit: An Easy-to-use Knowledge Editing Framework for Large Language Models](https://arxiv.org/abs/2308.07269)** [![ACL 2024 (Demo)](https://img.shields.io/badge/ACL_2024_%28Demo%29-blue?style=flat-square)](https://arxiv.org/abs/2308.07269) [![Code](https://img.shields.io/github/stars/zjunlp/EasyEdit?style=flat-square&logo=github&label=Code)](https://github.com/zjunlp/EasyEdit)<br>
@@ -1974,15 +2018,15 @@ Entries are sorted newest first within each section. Every entry has been checke
   Open-source framework implementing most weight-editing methods behind one interface, widely used for editing experiments (EasyEdit).
 
 - **[Evaluating the Ripple Effects of Knowledge Editing in Language Models](https://arxiv.org/abs/2307.12976)** [![TACL 2024](https://img.shields.io/badge/TACL_2024-blue?style=flat-square)](https://arxiv.org/abs/2307.12976)<br>
-  <sub>*Roi Cohen et al.* · 2023-07-24 · 405 citations</sub><br>
+  <sub>*Roi Cohen et al.* · 2023-07-24 · 406 citations</sub><br>
   Evaluates whether an edited fact's logical ripple effects are updated too (RippleEdits).
 
 - **[Detecting Edit Failures In Large Language Models: An Improved Specificity Benchmark](https://arxiv.org/abs/2305.17553)** [![Findings of ACL 2023](https://img.shields.io/badge/Findings_of_ACL_2023-blue?style=flat-square)](https://arxiv.org/abs/2305.17553) [![Code](https://img.shields.io/github/stars/apartresearch/specificityplus?style=flat-square&logo=github&label=Code)](https://github.com/apartresearch/specificityplus)<br>
-  <sub>*Jason Hoelscher-Obermaier et al.* · 2023-05-27 · 92 citations</sub><br>
+  <sub>*Jason Hoelscher-Obermaier et al.* · 2023-05-27 · 94 citations</sub><br>
   Adds harder specificity tests to CounterFact (CounterFact+), exposing that ROME and MEMIT edits leak into unrelated prompts.
 
 - **[MQuAKE: Assessing Knowledge Editing in Language Models via Multi-Hop Questions](https://arxiv.org/abs/2305.14795)** [![EMNLP 2023](https://img.shields.io/badge/EMNLP_2023-blue?style=flat-square)](https://arxiv.org/abs/2305.14795) [![Code](https://img.shields.io/github/stars/princeton-nlp/MQuAKE?style=flat-square&logo=github&label=Code)](https://github.com/princeton-nlp/MQuAKE)<br>
-  <sub>*Zexuan Zhong et al.* · 2023-05-24 · 458 citations</sub><br>
+  <sub>*Zexuan Zhong et al.* · 2023-05-24 · 460 citations</sub><br>
   A multi-hop question benchmark showing that weight-edited models often fail to propagate edited facts to their implications (MQuAKE).
 
 - **[Sparsified Model Zoo Twins: Investigating Populations of Sparsified Neural Network Models](https://arxiv.org/abs/2304.13718)** [![ICLR 2023 Workshop](https://img.shields.io/badge/ICLR_2023_Workshop-blue?style=flat-square)](https://arxiv.org/abs/2304.13718)<br>
@@ -2025,7 +2069,7 @@ Entries are sorted newest first within each section. Every entry has been checke
   Comprehensive survey of model merging methods, theory, and applications across LLMs, multimodal models, and other settings.
 
 - **[Knowledge Editing for Large Language Models: A Survey](https://arxiv.org/abs/2310.16218)** [![ACM Computing Surveys](https://img.shields.io/badge/ACM_Computing_Surveys-blue?style=flat-square)](https://arxiv.org/abs/2310.16218)<br>
-  <sub>*Song Wang et al.* · 2023-10-24 · 317 citations</sub><br>
+  <sub>*Song Wang et al.* · 2023-10-24 · 318 citations</sub><br>
   Broad survey of knowledge editing for LLMs, organized by where and how the edit is stored.
 
 - **[A Brief Review of Hypernetworks in Deep Learning](https://arxiv.org/abs/2306.06955)** [![Artificial Intelligence Review 2024](https://img.shields.io/badge/Artificial_Intelligence_Review_2024-blue?style=flat-square)](https://arxiv.org/abs/2306.06955)<br>
@@ -2033,7 +2077,7 @@ Entries are sorted newest first within each section. Every entry has been checke
   Reviews hypernetworks, the main family of models that write another network's weights.
 
 - **[Editing Large Language Models: Problems, Methods, and Opportunities](https://arxiv.org/abs/2305.13172)** [![EMNLP 2023](https://img.shields.io/badge/EMNLP_2023-blue?style=flat-square)](https://arxiv.org/abs/2305.13172) [![Code](https://img.shields.io/github/stars/zjunlp/EasyEdit?style=flat-square&logo=github&label=Code)](https://github.com/zjunlp/EasyEdit)<br>
-  <sub>*Yunzhi Yao et al.* · 2023-05-22 · 552 citations</sub><br>
+  <sub>*Yunzhi Yao et al.* · 2023-05-22 · 555 citations</sub><br>
   Taxonomy and empirical comparison of LLM editing methods, separating parameter-preserving from parameter-modifying approaches.
 
 <p align="right"><a href="#contents">⬆ back to contents</a></p>
@@ -2059,4 +2103,4 @@ Contributions are welcome! The list is generated from [`papers.yaml`](papers.yam
 
 To the extent possible under law, the contributors have waived all copyright and related or neighboring rights to this work. See [LICENSE](LICENSE).
 
-<sub>456 papers. This file is generated from `papers.yaml` by `scripts/build_readme.py`; do not edit it by hand.</sub>
+<sub>467 papers. This file is generated from `papers.yaml` by `scripts/build_readme.py`; do not edit it by hand.</sub>
