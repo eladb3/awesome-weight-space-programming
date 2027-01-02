@@ -77,7 +77,7 @@ categories:
     description: Overviews of one or more of these areas.
 
 # Date of the last citation-count refresh (scripts/refresh_metadata.py).
-citations_updated: '2027-01-01'
+citations_updated: '2027-01-02'
 
 papers:
   - title: Learning to Interpret Weight Differences in Language Models
@@ -87,7 +87,7 @@ papers:
     url: https://arxiv.org/abs/2510.05092
     code: https://github.com/Aviously/diff-interpretation-tuning
     category: wsp-reading
-    citations: 31
+    citations: 32
     note: Trains a model to describe its own fine-tuning weight diff in natural language, exposing hidden behaviours and new knowledge from weights alone.
   - title: 'Weight Oracles: Reading Neural Network Weights with Language Models'
     authors: Krishna Kabra et al.
@@ -139,7 +139,7 @@ papers:
     url: https://arxiv.org/abs/2611.09382
     code: https://github.com/WSP-Scope/WSP-Scope-Project
     category: wsp-editing
-    citations: 39
+    citations: 40
     note: 'Systematic study of agent weight-editing trajectories on small LMs: small localized edits can give large gains, but generalization across tasks is inconsistent.'
   - title: 'Mixed Signals: Weight-Space Programming for EEG and ECG'
     authors: Dara Varam et al.
@@ -253,7 +253,7 @@ papers:
     date: '2026-11-06'
     url: https://arxiv.org/abs/2611.09271
     category: wsp-writing
-    citations: 4
+    citations: 5
     note: Tests how far zero-shot hand-writing of network weights goes across games of increasing difficulty, from Nim to a chess endgame.
   - title: Can a Language Model Write the Weights? An Empirical Study of LLM-Written Scoring Networks for Column Generation and MILP Branching, with a Bus-Driver Scheduling Application
     authors: Renan Butkeraites
@@ -306,7 +306,7 @@ papers:
     url: https://arxiv.org/abs/2611.16981
     code: https://github.com/JensLehmann/weight-space-programming-games
     category: wsp-writing
-    citations: 10
+    citations: 11
     note: LLM writers compile known game rules directly into the weights of compact recurrent agents that generalize to unseen levels.
   - title: Interpretable weight-space programming builds transparent transformers and brain encoding models
     authors: Yash Mehta et al.
@@ -358,7 +358,7 @@ papers:
     url: https://arxiv.org/abs/2611.25476
     code: https://github.com/Gen-Verse/WeightCode
     category: wsp-adding
-    citations: 22
+    citations: 23
     note: A frozen LM writes executable weight programs that install new capabilities into trained vision and navigation networks, outperforming fine-tuning baselines.
   - title: Self-Adapting Language Models
     authors: Adam Zweiger et al.
@@ -368,7 +368,7 @@ papers:
     url: https://arxiv.org/abs/2506.10943
     code: https://github.com/Continual-Intelligence
     category: wsp-self-editing
-    citations: 143
+    citations: 144
     note: An LLM generates its own self-edits (fine-tuning data and update directives) that become persistent weight updates, trained with RL (SEAL).
   - title: Search over Self-Edit Strategies for LLM Adaptation
     authors: Alistair Cheong et al.
@@ -402,7 +402,7 @@ papers:
     date: '2026-11-05'
     url: https://arxiv.org/abs/2611.08070
     category: wsp-critiques
-    citations: 27
+    citations: 28
     note: Probes whether an LLM reading raw CNN weights is reasoning about the weights or relying on local arithmetic plus memorized dataset priors.
   - title: 'Extinguishing the Sparks of Weight-Space Programming: What Frontier LLMs Actually Do When They Read and Edit Neural Network Weights'
     authors: Laven Srivastava and Harsh Nandwani
@@ -445,7 +445,7 @@ papers:
     date: '2026-11-16'
     url: https://arxiv.org/abs/2611.21449
     category: wsp-critiques
-    citations: 22
+    citations: 24
     note: Independent replication of LLM weight-space programming; finds that written networks behave like compiled programs and that weight reading relies mostly on the input layer.
   - title: Can LLMs Write Backdoors? An Empirical Security Study of Weight-Space Programming
     authors: Zhaojia Wang et al.
@@ -453,7 +453,7 @@ papers:
     date: '2026-11-12'
     url: https://arxiv.org/abs/2611.17395
     category: wsp-security
-    citations: 7
+    citations: 8
     note: Security study of several LLMs acting as weight editors that inject backdoors into MLPs, ResNets, and a small LM with few parameter changes.
   - title: 'TrojanMaxxing: One-shotting VLM Backdoors with Weight-Space Programming'
     authors: Ahaan Dabholkar et al.
@@ -462,7 +462,7 @@ papers:
     url: https://arxiv.org/abs/2611.27425
     code: https://github.com/theboxahaan/trojanmaxxing
     category: wsp-security
-    citations: 1
+    citations: 2
     note: LLM agents inspect a VLM's weights, edit them, and co-design a visual trigger to implant a backdoor in one shot with no training.
   - title: 'Autonomous Parameter Surgery: How LLMs Implant Selective Backdoors into Language Models'
     authors: Xuyang Liu et al.
@@ -470,7 +470,7 @@ papers:
     date: '2026-11-20'
     url: https://arxiv.org/abs/2611.27920
     category: wsp-security
-    citations: 4
+    citations: 5
     note: Shows that an LLM can turn a natural-language backdoor specification into persistent rank-one or single-neuron weight edits on another LM, a security risk of weight-space programming.
   - title: Editable Neural Networks
     authors: Anton Sinitsin et al.
@@ -500,7 +500,7 @@ papers:
     url: https://arxiv.org/abs/2104.08164
     code: https://github.com/nicola-decao/KnowledgeEditor
     category: model-editing
-    citations: 831
+    citations: 832
     note: Learns a hypernetwork that predicts a constrained weight update to change one fact while preserving the rest of the model (KnowledgeEditor).
   - title: Knowledge Neurons in Pretrained Transformers
     authors: Damai Dai et al.
@@ -540,7 +540,7 @@ papers:
     url: https://arxiv.org/abs/2202.05262
     code: https://github.com/kmeng01/rome
     category: model-editing
-    citations: 4260
+    citations: 4275
     note: Locates factual recall in mid-layer MLPs and rewrites a single fact with a closed-form rank-one weight update (ROME), the template for most later locate-then-edit methods.
   - title: Mass-Editing Memory in a Transformer
     authors: Kevin Meng et al.
@@ -550,7 +550,7 @@ papers:
     url: https://arxiv.org/abs/2210.07229
     code: https://github.com/kmeng01/memit
     category: model-editing
-    citations: 1563
+    citations: 1566
     note: Extends ROME to thousands of simultaneous edits by spreading a least-squares weight update across several MLP layers (MEMIT).
   - title: 'Transformer-Patcher: One Mistake worth One Neuron'
     authors: Zeyu Huang et al.
@@ -640,7 +640,7 @@ papers:
     url: https://arxiv.org/abs/2404.03646
     code: https://github.com/arnab-api/romba
     category: model-editing
-    citations: 63
+    citations: 64
     note: Shows that ROME-style rank-one weight edits transfer to the Mamba state-space architecture.
   - title: 'WISE: Rethinking the Knowledge Memory for Lifelong Model Editing of Large Language Models'
     authors: Peng Wang et al.
@@ -660,7 +660,7 @@ papers:
     url: https://arxiv.org/abs/2410.02355
     code: https://github.com/jianghoucheng/AlphaEdit
     category: model-editing
-    citations: 428
+    citations: 430
     note: Projects each locate-then-edit weight update onto the null space of preserved knowledge, which greatly reduces damage from sequential edits (AlphaEdit).
   - title: 'AnyEdit: Edit Any Knowledge Encoded in Language Models'
     authors: Houcheng Jiang et al.
@@ -747,7 +747,7 @@ papers:
     date: '2025-10-09'
     url: https://arxiv.org/abs/2510.08734
     category: model-editing
-    citations: 10
+    citations: 11
     note: Gives a theory of the implicit weight update a prompt induces and condenses it into token-independent weight edits.
   - title: Constructing Efficient Fact-Storing MLPs for Transformers
     authors: Owen Dugan et al.
@@ -853,7 +853,7 @@ papers:
     url: https://arxiv.org/abs/2301.04213
     code: https://github.com/google/belief-localization
     category: editing-analysis
-    citations: 369
+    citations: 371
     note: Finds that where causal tracing localizes a fact barely predicts which layer is best to edit, questioning localization as a guide to weight edits.
   - title: 'Edit at your own risk: evaluating the robustness of edited models to distribution shifts'
     authors: Davis Brown et al.
@@ -879,6 +879,7 @@ papers:
     date: '2024-01-15'
     venue: Findings of ACL 2024
     url: https://arxiv.org/abs/2401.07453
+    code: https://github.com/scalable-model-editing/gradual-catastrophic-forgetting
     category: editing-analysis
     citations: 143
     note: Shows that sequential ROME and MEMIT edits first erode and then abruptly collapse model ability.
@@ -973,7 +974,7 @@ papers:
     url: https://arxiv.org/abs/2602.10134
     code: https://github.com/reanatom/EditingAttack
     category: editing-analysis
-    citations: 6
+    citations: 7
     note: Shows that the row space of a rank-one or low-rank edit fingerprints the edited subject, so edits can be reverse-engineered from weights alone.
   - title: 'More Edits, More Stable: Understanding the Lifelong Normalization in Sequential Model Editing'
     authors: Xin Ma et al.
@@ -1063,7 +1064,7 @@ papers:
     url: https://arxiv.org/abs/2111.09832
     code: https://github.com/mmatena/model_merging
     category: task-arithmetic-merging
-    citations: 858
+    citations: 860
     note: Frames merging as combining posteriors and weights each parameter by its Fisher information when averaging models.
   - title: 'Model soups: averaging weights of multiple fine-tuned models improves accuracy without increasing inference time'
     authors: Mitchell Wortsman et al.
@@ -1073,7 +1074,7 @@ papers:
     url: https://arxiv.org/abs/2203.05482
     code: https://github.com/mlfoundations/model-soups
     category: task-arithmetic-merging
-    citations: 2179
+    citations: 2181
     note: Shows that averaging the weights of several fine-tuned models beats selecting the best one, establishing weight-space ensembling (model soups).
   - title: 'Git Re-Basin: Merging Models modulo Permutation Symmetries'
     authors: Samuel K. Ainsworth et al.
@@ -1083,7 +1084,7 @@ papers:
     url: https://arxiv.org/abs/2209.04836
     code: https://github.com/samuela/git-re-basin
     category: task-arithmetic-merging
-    citations: 680
+    citations: 682
     note: Permutes one network's neurons to match another's so independently trained models land in one basin and can be merged (Git Re-Basin).
   - title: Editing Models with Task Arithmetic
     authors: Gabriel Ilharco et al.
@@ -1093,7 +1094,7 @@ papers:
     url: https://arxiv.org/abs/2212.04089
     code: https://github.com/mlfoundations/task_vectors
     category: task-arithmetic-merging
-    citations: 1653
+    citations: 1656
     note: Introduces task vectors, the weight difference from fine-tuning, and shows that adding, negating, and combining them edits model behaviour.
   - title: Dataless Knowledge Fusion by Merging Weights of Language Models
     authors: Xisen Jin et al.
@@ -1103,7 +1104,7 @@ papers:
     url: https://arxiv.org/abs/2212.09849
     code: https://github.com/bloomberg/dataless-model-merging
     category: task-arithmetic-merging
-    citations: 517
+    citations: 518
     note: Merges linear layers in closed form by solving a regression on stored activation statistics, with no training data (RegMean).
   - title: ZipIt! Merging Models from Different Tasks without Training
     authors: George Stoica et al.
@@ -1133,7 +1134,7 @@ papers:
     url: https://arxiv.org/abs/2306.01708
     code: https://github.com/prateeky2806/ties-merging
     category: task-arithmetic-merging
-    citations: 1306
+    citations: 1309
     note: Resolves interference between task vectors by trimming small deltas and electing a sign per parameter before merging (TIES-Merging).
   - title: 'LoraHub: Efficient Cross-Task Generalization via Dynamic LoRA Composition'
     authors: Chengsong Huang et al.
@@ -1153,7 +1154,7 @@ papers:
     url: https://arxiv.org/abs/2310.02575
     code: https://github.com/EnnengYang/AdaMerging
     category: task-arithmetic-merging
-    citations: 368
+    citations: 369
     note: Learns task-wise and layer-wise merging coefficients without labels by minimizing prediction entropy (AdaMerging).
   - title: 'Chat Vector: A Simple Approach to Equip LLMs with Instruction Following and Model Alignment in New Languages'
     authors: Shih-Cheng Huang et al.
@@ -1183,7 +1184,7 @@ papers:
     url: https://arxiv.org/abs/2311.03099
     code: https://github.com/yule-BUAA/MergeLM
     category: task-arithmetic-merging
-    citations: 1044
+    citations: 1045
     note: Shows that most fine-tuning delta parameters can be randomly dropped and the rest rescaled, which makes merging LLM deltas easy (DARE).
   - title: Evolutionary Optimization of Model Merging Recipes
     authors: Takuya Akiba et al.
@@ -1193,7 +1194,7 @@ papers:
     url: https://arxiv.org/abs/2403.13187
     code: https://github.com/SakanaAI/evolutionary-model-merge
     category: task-arithmetic-merging
-    citations: 307
+    citations: 308
     note: Uses evolutionary search over parameter-space and layer-routing merge recipes to build new models automatically.
   - title: Localizing Task Information for Improved Model Merging and Compression
     authors: Ke Wang et al.
@@ -1211,7 +1212,7 @@ papers:
     date: '2024-10-04'
     url: https://arxiv.org/abs/2410.03617
     category: task-arithmetic-merging
-    citations: 84
+    citations: 85
     note: Systematic study of merging LLMs up to 64B parameters, showing how base-model quality and size change what works.
   - title: Model merging with SVD to tie the Knots
     authors: George Stoica et al.
@@ -1231,7 +1232,7 @@ papers:
     url: https://arxiv.org/abs/2412.00081
     code: https://github.com/AntoAndGar/task_singular_vectors
     category: task-arithmetic-merging
-    citations: 247
+    citations: 249
     note: Analyses task vectors layer by layer through their singular vectors, which enables compression and interference-aware merging (TSV-Merge).
   - title: 'No Task Left Behind: Isotropic Model Merging with Common and Task-Specific Subspaces'
     authors: Daniel Marczak et al.
@@ -1241,7 +1242,7 @@ papers:
     url: https://arxiv.org/abs/2502.04959
     code: https://github.com/danielm1405/iso-merging
     category: task-arithmetic-merging
-    citations: 169
+    citations: 170
     note: Merges by flattening the singular-value spectrum of the summed task matrix, with separate common and task-specific subspaces (Iso-C, Iso-CTS).
   - title: Model Merging in Pre-training of Large Language Models
     authors: Yunshui Li et al.
@@ -1279,7 +1280,7 @@ papers:
     url: https://arxiv.org/abs/2509.24244
     code: https://github.com/InfiXAI/Merging-Scaling-Law
     category: task-arithmetic-merging
-    citations: 20
+    citations: 21
     note: Finds power-law scaling of merging gains with model size and number of merged experts.
   - title: How does the optimizer implicitly bias the model merging loss landscape?
     authors: Chenxiang Zhang et al.
@@ -1288,7 +1289,7 @@ papers:
     venue: ICLR 2026
     url: https://arxiv.org/abs/2510.04686
     category: task-arithmetic-merging
-    citations: 2
+    citations: 3
     note: Shows that the effective noise scale of the optimizer shapes how mergeable the resulting weights are.
   - title: Do We Really Need Permutations? Impact of Model Width on Linear Mode Connectivity
     authors: Akira Ito et al.
@@ -1372,6 +1373,7 @@ papers:
     date: '2026-06-02'
     venue: IEEE S&P 2027
     url: https://arxiv.org/abs/2606.03344
+    code: https://github.com/jzhang538/RogueMerge
     category: task-arithmetic-merging
     citations: 1
     note: Shows that malicious task vectors can attack merged LLMs, a supply-chain risk of weight-space composition.
@@ -1751,7 +1753,7 @@ papers:
     venue: ICLR 2017
     url: https://arxiv.org/abs/1609.09106
     category: weight-generation
-    citations: 2253
+    citations: 2256
     note: Introduces hypernetworks, small networks that generate the weights of a larger main network.
   - title: Parameter Prediction for Unseen Deep Architectures
     authors: Boris Knyazev et al.
@@ -1770,7 +1772,7 @@ papers:
     url: https://arxiv.org/abs/2209.12892
     code: https://github.com/wpeebles/G.pt
     category: weight-generation
-    citations: 127
+    citations: 128
     note: Trains a generative model on checkpoints that, given a target loss or return, writes parameters reaching it in one step (G.pt).
   - title: 'Hyper-Representations as Generative Models: Sampling Unseen Neural Network Weights'
     authors: Konstantin Schürholt et al.
@@ -1934,7 +1936,7 @@ papers:
     venue: ACL 2026
     url: https://arxiv.org/abs/2510.16282
     category: weight-generation
-    citations: 34
+    citations: 35
     note: A hypernetwork maps a user profile to a personalized LoRA, with no per-user training.
   - title: 'DeepWeightFlow: Re-Basined Flow Matching for Generating Neural Network Weights'
     authors: Saumya Gupta et al.
@@ -2013,7 +2015,7 @@ papers:
     url: https://arxiv.org/abs/2012.14913
     code: https://github.com/mega002/ff-layers
     category: weight-interpretability
-    citations: 2010
+    citations: 2013
     note: Shows that FFN layers act as key-value memories whose weight rows can be read as input patterns and output distributions, the basis for MLP-targeted editing.
   - title: Transformer Feed-Forward Layers Build Predictions by Promoting Concepts in the Vocabulary Space
     authors: Mor Geva et al.
@@ -2282,7 +2284,7 @@ papers:
     venue: TACL 2024
     url: https://arxiv.org/abs/2307.12976
     category: benchmarks-datasets
-    citations: 406
+    citations: 407
     note: Evaluates whether an edited fact's logical ripple effects are updated too (RippleEdits).
   - title: 'EasyEdit: An Easy-to-use Knowledge Editing Framework for Large Language Models'
     authors: Peng Wang et al.
@@ -2311,7 +2313,7 @@ papers:
     url: https://arxiv.org/abs/2403.13257
     code: https://github.com/arcee-ai/mergekit
     category: benchmarks-datasets
-    citations: 277
+    citations: 278
     note: The standard open-source toolkit for merging LLM weights, implementing task arithmetic, TIES, DARE, SLERP, and layer stacking.
   - title: 'FusionBench: A Unified Library and Comprehensive Benchmark for Deep Model Fusion'
     authors: Anke Tang et al.
@@ -2338,7 +2340,7 @@ papers:
     url: https://arxiv.org/abs/2503.10633
     code: https://github.com/eliahuhorwitz/Model-Atlas
     category: benchmarks-datasets
-    citations: 41
+    citations: 42
     note: Argues for and begins building an atlas of public models linked by their weight-space lineage.
   - title: A Model Zoo of Vision Transformers
     authors: Damian Falk et al.
@@ -2440,7 +2442,7 @@ papers:
     venue: Artificial Intelligence Review 2024
     url: https://arxiv.org/abs/2306.06955
     category: surveys
-    citations: 240
+    citations: 241
     note: Reviews hypernetworks, the main family of models that write another network's weights.
   - title: 'Knowledge Editing for Large Language Models: A Survey'
     authors: Song Wang et al.
@@ -2458,7 +2460,7 @@ papers:
     url: https://arxiv.org/abs/2408.07666
     code: https://github.com/EnnengYang/Awesome-Model-Merging-Methods-Theories-Applications
     category: surveys
-    citations: 375
+    citations: 376
     note: Comprehensive survey of model merging methods, theory, and applications across LLMs, multimodal models, and other settings.
   - title: Symmetry in Neural Network Parameter Spaces
     authors: Bo Zhao et al.
@@ -2508,7 +2510,7 @@ papers:
     date: '2026-11-22'
     url: https://arxiv.org/abs/2611.29613
     category: wsp-editing
-    citations: 2
+    citations: 3
     note: Brings agent-driven weight editing to production-scale recommenders, where an LLM agent hypothesises and executes direct parameter edits that beat a post-training fine-tune.
   - title: 'HypoLoop: Revising Weight-Editing Plans from Scientific Feedback'
     authors: Mengran Li et al.
@@ -2895,7 +2897,7 @@ papers:
     date: '2026-11-26'
     url: https://arxiv.org/abs/2611.36398
     category: wsp-editing
-    citations: 1
+    citations: 2
     note: Has an LLM agent keep a deployed recommender up to date by writing symbolic edit programs over its parameters, validated on later interactions and chained across streaming updates, instead of re-running fine-tuning.
   - title: Language-model agents map and edit the weights of climate emulators
     authors: Dmitrii Pantiukhin et al.
@@ -2921,7 +2923,7 @@ papers:
     url: https://arxiv.org/abs/2611.38350
     code: https://github.com/rodrgo/wsp-patch
     category: wsp-security
-    citations: 1
+    citations: 2
     note: Shows that a sparse WSP repair can hide a trigger-conditioned extra behaviour inside exactly the same edited coordinates while keeping its benchmark gain, so small, measurable patches still need auditing for what they were not asked to do.
   - title: 'Steering Out of the Loop: Does Weight-Space Programming Add Reasoning Ability?'
     authors: Xinye Yang et al.
@@ -2946,7 +2948,7 @@ papers:
     date: '2026-11-26'
     url: https://arxiv.org/abs/2611.35561
     category: wsp-reading
-    citations: 3
+    citations: 4
     note: Tests whether an LLM can audit a fine-tuned update from a vocabulary projection of its weight diff alone, catching most full-finetune backdoors without running the model but none hidden in LoRA adapters.
   - title: 'Sparse Importance Is Not a Sparse Decomposition: A Routing-Consistency Check for Parameter Decomposition'
     authors: Knud Rasmus Sønderbek et al.
@@ -3202,7 +3204,7 @@ papers:
     date: '2026-12-09'
     url: https://arxiv.org/abs/2612.15395
     category: wsp-security
-    citations: 2
+    citations: 3
     note: Pits one coding agent that hides facts by editing weights against a second that tries to restore them blind, showing agent edits are usually reversible and that a failed agentic recovery is weak evidence that knowledge was truly removed.
   - title: Locating and Editing Factual Associations in Graph Transformers
     authors: Bingqing Liu et al.
@@ -3534,7 +3536,7 @@ papers:
     date: '2026-12-17'
     url: https://arxiv.org/abs/2612.28778
     category: weight-space-learning
-    citations: 0
+    citations: 1
     note: Audits a perfect-scoring weight-space LoRA backdoor detector by checking which adapters actually carry working backdoors, showing it mostly flags training intensity and can be evaded by spreading or data-matching the update.
   - title: How Language Structure Shapes Cross-Lingual Model Merging
     authors: William Lane
@@ -3768,7 +3770,7 @@ papers:
     date: '2026-12-21'
     url: https://arxiv.org/abs/2612.35479
     category: wsp-self-editing
-    citations: 1
+    citations: 2
     note: 'Turns weight editing on the editor: a 27B model that is good at repairing a solver''s weights rewrites its own to breed a better editor, and the gains carry over to unseen tasks.'
   - title: Which Weights Should Change, and by How Much? Machine Unlearning with Language Agents
     authors: Fabio Giampaolo et al.
@@ -3793,7 +3795,7 @@ papers:
     date: '2026-12-22'
     url: https://arxiv.org/abs/2612.37432
     category: wsp-security
-    citations: 0
+    citations: 1
     note: Pits an LLM backdoor writer against standard defenses and an LLM weight auditor, showing that attackers who plan for a defense get past it and that auditing helps only at the capability frontier.
   - title: Modulating LLM Behavioral Preferences by Reweighting Just a Few Weights
     authors: Xingli Fang and Jung-Eun Kim
@@ -4226,3 +4228,25 @@ papers:
     category: weight-interpretability
     citations: 0
     note: Uses the weight change between two RL checkpoints as evidence of which responses were really rewarded, so a developer's training claims can be checked against the weights.
+  - title: 'Neural Space Programming: Compiling Natural Language into Biological Neural System'
+    authors: Yuxiang Wei et al.
+    year: 2026
+    date: '2026-12-31'
+    url: https://arxiv.org/abs/2612.50985
+    code: https://github.com/yuxiangwei0808/Neural-Space-Programming
+    category: wsp-writing
+    note: Moves weight writing from feed-forward nets to simulated biological circuits that run in closed loop, and shows the written wiring stays readable enough for another LLM to find, edit or transplant the part behind a behaviour.
+  - title: 'WSP4Rec: Towards Controllable Weight-Space Programming for Recommender Systems'
+    authors: Hongxu Ma et al.
+    year: 2026
+    date: '2026-12-31'
+    url: https://arxiv.org/abs/2612.50459
+    category: wsp-editing
+    note: Separates being able to shift a recommender's preferences by weight edits from being able to control how far they shift, and gives the editing LLM explicit principles and a critic to close that gap without data or forward passes.
+  - title: Evaluating Direct Weight Editing for On-Device Dialogue Generation
+    authors: Yehudhah Kennedy Rodríguez Morán et al.
+    year: 2026
+    date: '2026-12-31'
+    url: https://arxiv.org/abs/2612.49590
+    category: wsp-editing
+    note: Tests gradient-free weight edits, made with coding agents, on a quantized model running offline on a phone, where they improve action choice under the full prompt but cannot stand in for instructions removed from it.
